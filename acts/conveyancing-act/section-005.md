@@ -1,0 +1,2 @@
+5. Notice.
+COVENANTS FOR TITLE
