@@ -1,0 +1,5 @@
+THE LABOUR OFFICERS POWERS) ACT
+Cap. 203.
+Law
+26of 1956.
+[29th April, 1943.]
