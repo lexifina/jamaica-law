@@ -1,0 +1,10 @@
+10. Regulations.
+SCHEDULE
+[The jnclusion of this page is authorized by L.N.90/1993]
+
+(ENCOURAGEMENT)
+THE BAUXITE AND ALUMINA INDUSTRIES
+Cap.37.
+(ENCOURAGEMENT) ACT
+37of1967
+50f1
