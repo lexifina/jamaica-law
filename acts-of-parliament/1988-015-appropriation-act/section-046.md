@@ -1,0 +1,3 @@
+46.
+Post and Telegraphs Department ...
+59,542,000

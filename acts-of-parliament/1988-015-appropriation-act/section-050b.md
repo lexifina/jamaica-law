@@ -1,0 +1,8 @@
+50B.
+Ministry of Local Government
+(Capital)
+(Multilateral/Bilateral Programme)
+121,432,000
+TOTAL
+4,732,733,900 50,547,0000
+PRINTED BY THE GOVERNMENT PRINTER.DUKE STREET, KINGSTON,JANAICA.

@@ -1,0 +1,3 @@
+37A.
+Ministry of Agriculture (Capital) ...
+30,070,000
