@@ -1,0 +1,4 @@
+THE MONTEGO BAY (STATUS OF CITY) ACT
+Act
+23 of1980.
+[9th October, 1980.]
