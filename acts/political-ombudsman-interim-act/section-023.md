@@ -1,0 +1,4 @@
+23.Nothing in this Act shall be construed as limiting or
+remedies.
+affecting any remedy or right of appeal, objection or procedure
+given to any person by any other provision of law.
