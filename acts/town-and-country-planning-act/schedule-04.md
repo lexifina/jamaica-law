@@ -1,0 +1,3 @@
+FOURTH SCHEDULE
+[Repealed by Act 3 of 1999.]
+16/1993
