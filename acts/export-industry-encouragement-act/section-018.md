@@ -1,0 +1,38 @@
+18.1The Minister may make regulations in regard to-
+(a) any matters required by this Act to be prescribed;
+11/1968
+b the particulars to be furnished by an approved export
+S.5.
+manufacturer to which section 11 applies;.
+c the terms and conditions under which an approved
+export manufacturer may utilize the services of
+outworkers, that is to say, persons to whom articles or
+materials are given out to be made up, cleaned,
+
+washed, altered, ornamented, finished or repaired or
+adapted for sale in their own homes or on other
+premises not under the control or management of the
+person who gave out the articles or materials;.
+(d) the terms and conditions under which an approved.
+export manufacturer may sell or otherwise dispose of
+genuine wastes arising from the manufacturer of the
+approved export product;
+(e) the imposition of conditions and restrictions on a
+company which ceases to be an approved export
+manufacturer when an order made under section 4 is
+revoked under the provisions of section 17;
+any matter or thing connected with the construction,.
+supervision or control of a factory used or intended to
+be used for the manufacturer of an approved export
+product;
+(g) any other matter or thing, whether similar to the above
+or not, in respect of which it may be expedient to
+make regulations for the purpose of carrying this Act
+into effect.
+(2) Any regulation made under subsection (1) may
+provide in respect of the breach of any of the provisions thereof
+that the offender shall be liable to a fine not exceeding fifty s2001
+S.4.
+thousand dollars, or to such term of imprisonment with hard
+labour not exceeding twelve months, or to both such fine and
+imprisonment, as may be therein prescribed.
