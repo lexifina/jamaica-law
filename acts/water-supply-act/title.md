@@ -1,0 +1,7 @@
+THE WATER SUPPLY ACI
+L.
+17of1958.
+Act
+10of 1963
+S.20.
+[6th March,1958.]
