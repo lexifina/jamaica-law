@@ -1,0 +1,6 @@
+THE TELEGRAMS (PRODUCTION OF) ACT
+Cap. 376.
+Act
+42 of 1969
+3rd Sch.
+[2nd May, 1940.]
