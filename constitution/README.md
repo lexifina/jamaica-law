@@ -70,3 +70,5 @@ the amending Act prints them:
 | schedule-03 | under the Law shall | under the Act shall | official consolidation |
 
 The rest of the Order in Council (preamble, sections 1 to 22 and the First Schedule): [order-in-council-1962/](order-in-council-1962/README.md).
+
+Official notes: [notes.json](notes.json) holds the 52 notes printed in the Ministry of Justice revised edition of the Order (amended to Act 13 of 2011): the "Amended by" list, 35 marginal amendment notes and 16 bracketed repeal/deletion notes, each with the provision it sits beside, read from the page images (`tools/constitution/notes.py`); none was left out as unreadable.
