@@ -1,0 +1,6 @@
+THE VENEREAL DISEASE ACT
+Cap.407.
+Act
+7 of 2011
+[15th July, 1937.]
+Sch.
