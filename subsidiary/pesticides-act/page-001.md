@@ -1,0 +1,9 @@
+THE PESTICIDES ACT
+REGULATIONS
+(under section 16)
+The Pesticides Regulations, 1996
+L.N.10/96
+46/06
+86/2004
+106A/2004
+130B/2009
