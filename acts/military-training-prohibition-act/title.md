@@ -1,0 +1,9 @@
+Cap.311.
+Law
+12 of 1962
+THE MILITARY TRAINING (PROHIBITION) ACT
+S. 215.
+Act
+42 of 1969.
+[1865.]
+3rd Sch.
