@@ -1,0 +1,35 @@
+L.N.4/1976]
+page is authorized
+Date
+Disc No.
+Date
+Disc No.
+Date
+Disc No.
+Date
+Disc No.
+Expiry
+Licence
+Expiry
+Licence
+Expiry
+Licence
+Expiry
+Licence
+161
+YEARLY RATE OF TAX
+inclusion
+DATE
+ADDRESS
+REGISTERED OWNER
+DATE
+The
+ADDRESS
+REGISTERED OWNER
+ADDRESS
+REGISTERED OWNER
+PATE
+ADDRESS
+REGISTERED OWNER
+REGISTRATION NO
+REGISTRATIONBOOKNO.
