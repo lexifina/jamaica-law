@@ -1,0 +1,7 @@
+THE FATAL ACCIDENTS ACT
+Cap.125
+Law
+17 of1955.
+[1845.]
+Act
+23 of 1979.
