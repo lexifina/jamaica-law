@@ -1,0 +1,4 @@
+THE REPUBLIC OF THE GAMBIA ACT
+Act
+38 of 1971.
+[24th A pril, 1970.]
