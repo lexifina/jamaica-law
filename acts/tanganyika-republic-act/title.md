@@ -1,0 +1,4 @@
+THE TANGANYIKA REPUBLIC ACT
+Act
+53of1963
+[9th December, 1962.]
