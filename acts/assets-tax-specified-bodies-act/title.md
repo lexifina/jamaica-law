@@ -1,0 +1,5 @@
+THE ASSETS TAX (SPECIFIED BODIES) ACT
+Acts
+33of2002,
+31of 2005.
+[2nd Jamuary, 2003.]
