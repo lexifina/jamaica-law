@@ -1,0 +1,7 @@
+THE CROWN AGENTS (POWER TO VARY
+Cap.85.
+INVESTMENTS) ACT
+Act
+42 of 1969
+3rd Sch.
+[7th December, 1926.]
