@@ -1,0 +1,4 @@
+THE REPUBLIC OF MALTA ACT
+Act
+50of1975.
+[13th December, 1974.]
