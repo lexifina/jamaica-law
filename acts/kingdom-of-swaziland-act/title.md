@@ -1,0 +1,4 @@
+THE KINGDOM OF SWAZILAND ACT
+Act
+20 of 1969.
+[6th September, 1968.]
