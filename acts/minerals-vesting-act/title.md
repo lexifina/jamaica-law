@@ -1,0 +1,7 @@
+THE MINERALS VESTING) ACT
+Cap.251.
+La
+290f1960
+[30th August, 1947.]
+2564
+S. 1L.
