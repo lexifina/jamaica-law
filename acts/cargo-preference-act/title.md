@@ -1,0 +1,4 @@
+THE CARGO PREFERENCE ACT
+[15th June, 1979.]
+Act
+11 of 1979.
