@@ -1,0 +1,19 @@
+9.(1) Where the Minister is satisfied that the object of special
+any experiment permitted to be performed by a licensee
+permits
+under this Act would necessarily be frustrated-
+() by the performance of such experiment under any
+anaesthetic; or
+(b) by killing the animal on which such experiment.
+is performed before it recovers from the influence
+of.any anaesthetic,
+he may grant a special permit authorizing the licensee to
+perform such experiment without administering any
+
+ANIMALS (CONTROL OF EXPERIMENTS)
+anaesthetic to the animal or without killing the animal
+before it recovers from the influence of such anaesthetic as
+the case may be.
+(2) Any special permit under this section shall
+specify the period for which it shall remain in force.
+Records
