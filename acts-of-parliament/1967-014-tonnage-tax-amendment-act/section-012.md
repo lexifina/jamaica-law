@@ -1,0 +1,3 @@
+12. Shingles of any kind
+per 1,o0o or part thereof ...
+4 0
