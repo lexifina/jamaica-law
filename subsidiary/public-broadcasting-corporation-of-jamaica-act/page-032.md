@@ -1,0 +1,42 @@
+JAMAICA BROADCASTING CORPORATION) ORDER, 2006
+APPENDIX, contd.
+JBC Asset Listing-Motor Vehicles
+Descriptions
+Reg.#
+Chassis#
+CC Rating
+1991Suzuki
+4089 BL
+SJ70-30778
+1298
+Samurai
+1990FordF350-
+858QCC
+2FTJW306LCA93462
+47
+EFIJ X s/wagon
+1991Suzuki
+9485AS
+SJ70307567
+1298
+Samurai JX
+s/wagon
+1990Williamson
+TT 1126
+1W12221J5004416
+10
+Boom Box
+1991 Isuzu WFR
+558TCC
+JADWFR62FLI1 1719
+29
+Panel Van
+1991Isuzu
+7543AI
+JADWFR62FL7100403
+30
+WFR62F 15Seater
+Bus
+Dated this 30th day of March2006
+BURCHELL WHITEMAN
+Minister of Information.
