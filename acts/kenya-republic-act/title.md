@@ -1,0 +1,4 @@
+THE KENYA REPUBLIC ACT
+Act
+25 of 1965.
+[12th December, 1964.]
