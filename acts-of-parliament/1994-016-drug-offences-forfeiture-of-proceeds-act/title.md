@@ -1,0 +1,3 @@
+(Act/6 of 1994)
+ARRANGEMENT OF SECTIONS
+PART I. Preliminary
