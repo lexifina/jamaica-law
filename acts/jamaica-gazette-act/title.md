@@ -1,0 +1,6 @@
+Cap. 173.
+THE JAMAICA GAZETTE ACT
+Act
+420f1969
+3rd Sch.
+[18thMay.1906.]
