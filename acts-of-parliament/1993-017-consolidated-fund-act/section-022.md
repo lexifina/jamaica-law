@@ -1,0 +1,3 @@
+22. Police Department
+2,118,253.0
+...

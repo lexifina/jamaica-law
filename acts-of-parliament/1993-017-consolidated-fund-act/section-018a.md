@@ -1,0 +1,3 @@
+18A. Ministry of the Public Service
+and Environment, Capital ...
+44,000.0

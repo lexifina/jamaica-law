@@ -1,0 +1,6 @@
+11.
+Customs and Excise Duties
+Department
+...
+66,529.0
+...
