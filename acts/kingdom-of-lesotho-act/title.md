@@ -1,0 +1,4 @@
+THE KINGDOM OF LESOTHO ACT
+Act
+36of1967.
+[4th October, 1966.]
