@@ -1,0 +1,4 @@
+THE REPUBLIC OF NAURU ACT
+Act
+16 of 1970.
+[31st January, 1968.]
