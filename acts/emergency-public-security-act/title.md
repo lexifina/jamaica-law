@@ -1,0 +1,6 @@
+THE EMERGENCY (PUBLIC SECURITY) ACT
+Cap. 112.
+Law
+40 of 1961.
+[2nd August, 1939.] 10ot1966.
+Act.
