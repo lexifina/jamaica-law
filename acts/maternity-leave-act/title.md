@@ -1,0 +1,4 @@
+THE MATERNITY LEAVE ACT
+Act
+[31st December, 1979.]
+44of 1979
