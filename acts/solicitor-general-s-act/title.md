@@ -1,0 +1,3 @@
+THE SOLICITOR-GENERAL'S ACT
+Cap. 362.
+[23rd March, 1939.]
