@@ -1,0 +1,3 @@
+(Act 13 of 1987)
+ARRANGEMENT OF SECTIONS
+Preliminary
