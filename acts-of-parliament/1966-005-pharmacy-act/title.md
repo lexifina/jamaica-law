@@ -1,0 +1,3 @@
+(Act 5 of 1966)
+ARRANGEMENT OF SECTIONS
+PART I-Preliminary
