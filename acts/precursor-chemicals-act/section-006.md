@@ -1,0 +1,16 @@
+6.1 Any person who proposes to engage in any pres-
+Application
+cribed activity shall, subject to section 7, apply in the
+to engage in
+prescribed
+prescribed form and manner to the competent authority for a
+activity.
+licence to engage in such prescribed activity.
+(2) An application under subsection (1) shall be
+accompanied by the prescribed fee and such information or
+document as may be prescribed or as the competent authority
+may require.
+3) The competent authority shall, upon receipt of an
+application under subsection (1), cause to be carried out an
+inspection of the premises where the prescribed activity is to
+be carried out.
