@@ -1,0 +1,12 @@
+33. Where an offence under this Act or any regulations made
+body
+hereunder which has been committed by a body corporate is
+corporate.
+proved to have been committed with the consent or connivance
+of, or be attributable to any negligence on the part of, any
+director,  manager, secretary or other officer of the body
+corporate, the director, manager, secretary or other officer of
+the body corporate as well as the body corporate shall be liable
+to be proceeded against and punished accordingly
+PART VII. Enforcement
+Powers of
