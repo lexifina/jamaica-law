@@ -1,0 +1,4 @@
+THE CONSULAR FEES ACT
+Act
+28of 1964.
+[22nd June, 1964.]
