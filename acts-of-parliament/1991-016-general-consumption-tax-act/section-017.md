@@ -1,0 +1,3 @@
+17.Application of Excise Duty Act to Part..
+PART IV
+PROVISIONS RELATING TO MAKING OF TAXABLE SUPPLY
