@@ -1,0 +1,5 @@
+THE LEGITIMATION ACT
+Cap.217.
+Law
+18 of 1961.
+[3rd June, 1909.]
