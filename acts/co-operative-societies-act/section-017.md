@@ -1,0 +1,1 @@
+17. Charge and set off in respect of shares or interest of members..

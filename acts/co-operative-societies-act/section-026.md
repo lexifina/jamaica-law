@@ -1,0 +1,3 @@
+26. Voting rights.
+
+CO-OPERATIVE SOCIETIES

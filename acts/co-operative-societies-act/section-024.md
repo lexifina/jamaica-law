@@ -1,0 +1,1 @@
+24. Members not to exercise rights until due payment made
