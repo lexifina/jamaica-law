@@ -1,0 +1,22 @@
+FEESANDFORMS) REGULATIONS,2016
+FIRST SCHEDULE,COnt'd.
+NAME, ADDRESS,DATE OF BIRTH and PLACE OF BIRTH OFDIRECTORS:(Identify
+clearly the Director who would qualify for Registration in his own right)
+NAME
+ADDRESS
+DATEOF
+PLACEOF
+BIRTH'
+BIRTH
+NAME ADDRESS,DATE OFBIRTH and PLACEOF BIRTH OF SECRETARY
+Attach Certificate Copy of Certificate of Incorporation.
+SECTION2
+(To be completed in the case.of an individual)
+TRNNO
+SURNAME
+FIRSTNAME
+MIDDLE.NAME
+DATEOFBIRTH
+PLACEOF BIRTH
+HOMEADDRESS
+TELEPHONENUMBER
