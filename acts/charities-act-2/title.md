@@ -1,0 +1,2 @@
+THE CHARITIES ACT
+PART I. Preliminary
