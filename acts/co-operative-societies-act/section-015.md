@@ -1,0 +1,1 @@
+15. Disposal of produce to or through a registered society.
