@@ -1,0 +1,3 @@
+(Act 12 of 1985)
+ARRANGEMENT OF SECTIONS
+PART I---Preliminary
