@@ -1,0 +1,16 @@
+8.--(1) The inspector may cause any diseased or suspected
+animal, or any animal which had been in the same stable,
+suspected
+animals.
+shed, pen, field, pasture, or other similar place, or in the
+same herd or flock as, or in contact with, any diseased or
+suspected animal, whether or not any such place has been
+declared to be an infected place or is within an infected
+area, to be slaughtered in order to prevent the spread of the
+disease; and for such purpose the inspector may give all
+such directions as he may consider necessary..
+(2) The inspector may, for the purpose of observation
+and treatment, take possession of and retain any animal
+liable to be slaughtered under this section, but subject to
+payment of compensation as in the case of actual slaughter.
+Disposal of
