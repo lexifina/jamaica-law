@@ -1,0 +1,6 @@
+Cap. 110.
+Act
+THE EMERGENCY (LIGHTING CONTROL) ACT
+42 of 1969.
+3rd Sch.
+[19th January, 1939.]
