@@ -1,0 +1,4 @@
+THE MALAWI REPUBLIC ACT
+Act
+20 of 1967.
+[6th July, 1967.]
