@@ -1,0 +1,6 @@
+THE TREASON FELONY ACT
+Cap.390.
+Act
+42of1969
+[6th March, 1869.]
+3rd Sch.
