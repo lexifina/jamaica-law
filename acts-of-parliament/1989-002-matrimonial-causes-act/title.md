@@ -1,0 +1,3 @@
+(Act 2 of 1989)
+ARRANGEMENT OF SECTIONS
+Preliminary
