@@ -1,0 +1,4 @@
+THE TOURIST SHOPPING ACT
+Act
+32 of 1971.
+[31st August, 1973.]
