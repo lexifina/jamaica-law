@@ -1,0 +1,903 @@
+5. The provisions of sections 2, 3, 4, 5, 6, 7, 8 and 9 of Status,
+Article VIll of the Association Agreement shall have the
+immunities
+and privi-
+force of law in Jamaica, subject to the proviso that nothing
+leges of the
+Association
+in section 9 of Article Vlll of the Association Agreement
+shall be construed-
+(i) as entitling the Association to import goods free
+of customs duty without any restriction on their
+subsequent sale in the country to which they were
+imported;
+(ii) as conferring on the Association any exemption
+from duties or taxes which form part of the price
+of goods sold; or
+(iii) as conferring on the Association any exemption
+from taxes or duties which are in fact no more
+than charges for services rendered
+
+AGREEMENT
+SCHEDULE
+(Section 2)
+ARTICLES OF AGREEMENT OF THE INTERNATIONAL
+DEVELOPMENT ASSOCIATION
+The Governments on whose behalf this Agreement is signed,
+Considering:
+That mutual cooperation for constructive economic purposes
+healthy development of the world economy and balanced growth of
+international trade foster international relationships conducive to the
+maintenance of peace and world prosperity;.
+That an acceleration of economic development which will promote
+higher standards of living and economic and social progress in the less-
+developed countries is desirable not only in the interests of those
+countries but also in the interests of the international community as a
+whole;
+That achievement of these objectives would be facilitated by an
+increase in the international flow of capital, public and private, to assist
+in the development of the resources of the less-developed countries,
+do hereby agree as follows:.
+INTRODUCTORY ARTICLE
+The International Development Association (hereinafter called"the
+Association') is established and shall operate in accordance with the
+following provisions:.
+ARTICLE I
+Purposes
+The purposes of the Association are to promote economic develop-
+ment, increase productivity and thus raise standards of living in the
+less-developed areas of the world included within the Association's
+membership.in particular by providing finance to meet their important
+developmental requirements on terms which are more flexible and bear
+less heavily on the balance of payments than those of conventional
+loans, thereby furthering the developmental objectives of the Inter
+national Bank for Reconstruction and Development hereinafter
+called "the Bank") and supplementing its activities.
+The Association shall be guided in all its decisions by the provisions
+of this Article.
+ARTICLE II
+Membership:Initial Subscriptions
+SEcriON 1.Membership
+a The original members of the Association shall be those members
+of the Bank listed in Schedule A hereto which, on or before the date
+specificd in Article XI, section 2 c), accept membership in the
+Association.
+[Ihe inclusion of this page is authorized by L.N. 480/1973]
+
+AGREEMENT
+(b) Membership shal be open to other members of the Bank at
+determine.
+SEcriON 2.Initial Subscription
+(a) Upon accepting membership, each member shall subscribe funds
+in the amount assigned to it. Such subscriptions are herein referred
+to as initial subscriptions.
+b The initial subscriptions assigned to each original member shall
+be in the amount set forth opposite its name in Schedule A, expressed
+in terms of United States dollars of the weight and fineness in effect on
+January 1,1960.
+c Ten per cent of the initial subscription of each original member
+shall be payable in gold or freely convertible currency as follows: fifty
+per cent within thirty days after the date on which the Association shall
+begin operations pursuant to Article XI, section 4, or on the date on
+which the original member becomes a member, whichever shall be
+later; twelve and one-half per cent one year after the beginning of
+operations of the Association and twelve and one-half per cent each
+year thereafter at annual intervals until the ten per cent portion of the
+initial subscription shall have been paid in full.
+(d) The remaining ninety per cent of the initial subscription of each
+original member shall be payable in gold or freely convertible currency
+in the case of members listed in Part I of Schedule A, and in the
+currency of the subscribing member in the case of members listed in
+Part II of Schedule A. This ninety per cent portion of initial subscrip-
+tions of original members shall be payable in five equal annual instal
+ments as follows: the first such instalment within thirty days after the
+date on which the Association shall begin operations pursuant to Article
+XI, section 4, or on the date on which the original member becomes
+a member, whichever shall be later; the second instalment one year
+after the beginning of operations of the Association, and succeeding
+instalments each year thereafter at annual intervals until the ninety
+(e) The Association shall accept from any member, in place of any
+part of the member's currency paid in or payable by the member under
+the preceding subsection (d) or under section 2 of Article IV and not
+needed by the Association in its operations, notes or similar obligations
+issued by the government of the member or the depository designated
+by such member, which shall be non-negotiable, non-interest-bearing
+and payable at their par value on demand to the account of the
+Association in the designated depository.
+ For the purposes of this Agreement the Association shall re-
+gard as *freely convertible currency":
+(i) currency of a member which the Association determines,
+after consultation with the International Monetary Fund, is
+adequately convertible into the currencies of other members
+for the purposes of the Association's operations; or
+
+INTERNATIONAL DEVELOPMENT ASSOCIATION
+AGREEMENT
+(ii) currency of a member which such member agrees, on terms
+satisfactory to the Association, to exchange for the currencies
+of other members for the purposes of the Association's
+operations.
+(g) Except as the Association may otherwise agree, each member
+listed in Part I of Schedule A shall maintain, in respect of its currency
+paid in by it as freely convertible currency pursuant to subsection (d).
+of this section,the same convertibility as existed at the time of payment.
+h The conditions on which the initial subscriptions of members
+other than original members may be made, and the amounts and the
+terms of payment thereof, shall be determined by the Association
+pursuant to section 1 b of this Article.
+SEcTioN 3. Limitation on Liability
+No member shall be liable, by reason of its membership, for
+obligations of the Association.
+ARTICLE III
+Additions to Resources
+SEcrioN 1. Additional Subscriptions
+a The Association shall at such time as it deems appropriate in
+the light of the schedule for completion of payments on initial
+subscriptions of original members, and at intervals of approximately
+five years thereafter, review the adequacy of its resources and, if it
+deems desirable, shall authorize a general increase in subscriptions.
+Notwithstanding the foregoing, general or individual increases in
+increase shall be considered only at the request of the member involved.
+subscriptions.
+b Subject to the provisions of paragraph c below when addi
+tional subscriptions are authorized, the amounts authorized for sub-
+scription and the terms and conditions relating thereto shall be as
+determined by the Association.
+(c) When any additional subscription is authorized. each member
+shall be given an opportunity to subscribe, under such conditions as.
+shall be reasonably determined by the Association, an amount which
+will enable it to maintain its relative voting power, but no member shall
+be obligated to subscribe.
+(d All decisions under this section shall be made by a two-thirds
+majority of the total voting power.
+Secrion 2. Supplementary Resources Provided by a Member in the
+Currency of Another Member
+(a) The Association may enter into arrangements, on such terms
+and conditions consistent with the provisions of this Agreement as
+
+AGREEMENT
+additional subscription, supplementary resources in the currency of
+another member, provided that the Association shall not enter into
+any such arrangement unless the Association is satisfied that the
+member whose currency is involved agrees to the use of such currency
+as supplementary resources and to the terms and conditions governing
+such use. The arrangements under which any such resources are
+received may include provisions regarding the disposition of earnings
+on the resources and regarding the disposition of the resources in the
+event that the member providing them ceases to be a member or the
+Association permanently suspends its operations.
+6 The Association shall deliver to the contributing member a
+Special Development Certificate setting forth the amount and currency
+of the resources so contributed and the terms and conditions of the
+arrangement relating to such resources. A Special Development
+Certificate shall not carry any voting rights and shall be transferable
+only to the Association.
+c Nothing in this section shall preclude the Association from
+accepting resources from a member in its own currency on such terms
+as may be agreed upon.
+ARTICLEIV
+Currencies
+SEcTIoN 1.Use of Currencies
+(a) Currency of any member listed in Part II of Schedule A, whether
+or'not freely convertible, received by the Association pursuant to
+Article II, section 2d), in payment of the ninety per cent portion pay-
+able thereunder in the currency of such member,and currency of such
+member derived therefrom as principal, interest or other charges, may
+be used by the Association for administrative expenses incurred by
+the Association in the territories of such member and, insofar as
+consistent with sound monetary. policies, in payment for goods and
+services produced in the territories of such member and required for
+projects financed by the Association and located in such territories;
+and in addition when and to the extent justified by the economic and
+financial situation of the member concerned as determined by agreement
+between the member and the Association, such currency shall be freely
+convertible or otherwise usable for projects financed by the Association
+and located outside the territories of the member.
+(6) The usability of currencies received by the Association in pay-
+ment of subscriptions other than initial subscriptions of original
+other charges, shall be governed by the terms and conditions on which
+such subscriptions are authorized.
+(c) The usability of currencies received by the Association as
+supplementary resources other than subscriptions, and currencies derived
+
+INTERNATIONAL DEVELOPMENT ASSOCIATION
+AGREEMENT
+therefrom as principal, interest or other charges, shall be governed by
+the terms of the arrangements pursuant to which such currencies are
+received,
+(d) All other currencies received by the Association may be freely
+used and exchanged by the Association and shall not be subject to
+any restriction by the member whose currency is used or exchanged
+provided that the foregoing shall not preclude the Association from
+entering into any arrangements with the member in whose territories
+any project financed by the Association is located restricting the use
+by the Association of such member's currency received as principal,
+interest or other charges in connection with such financing.
+(e) The Association shall take appropriate steps to ensure that,
+over reasonable intervals of time, the portions of the subscriptions
+paid under Article II, section 2d) by members listed in Part I of
+Schedule A shall be used by the Association on an approximately pro
+rata basis; provided, however, that such portions of such subscrip-
+tions as are'paid in gold or in a currency other than that of the sub.
+scribing member may be used more rapidly..
+SF.crion 2. Maintenance of Vaiue of Currency Holdings
+(a) Whenever the par value of a member's currency is reduced
+or the foreign exchange value of a member's currency has, in the
+opinion of the Association, depreciated to a significant extent within
+that member's territories, the member shall pay to the Association
+within a reasonable time an additional amount of its own currency
+sufficient to maintain the value, as of the time of subscription, of the
+amount of the currency of such member paid in to the Association
+by the member under Article II, section 2(d). and currency furnished
+under the provisions of the present paragraph, whether or not such
+currency is held in the form of notes accepted pursuant to Article II
+section 2(e); provided, however, that the foregoing shall apply only
+so long as and to the extent that such currency shall not have been
+(6) Whenever the par value of a member's currency is increased,
+or the foreign exchange value of a member's currency has, in the
+opinion of the Association, appreciated to a significant extent within
+that member's territories, the Association shall return to such member
+within a reasonable time an amount of that member's currency equal
+to the increase in the value of the amount of such currency to which
+the provisions of paragraph (a) of this section are applicable.
+c The provisions of the preceding paragraphs may be waived by
+the Association when a uniform proportionate change in the par value
+of the currencies of all its members is made by the International
+Monetary Fund.
+d Amounts furnished under the provisions of paragraph (a of
+this section to maintain the value of any currency shall be convertible
+and usable to the same extent as such currency.
+
+AGREEMENT
+ARTICLE V
+Operations
+Section 1. Use of Resources and conditions of Financing
+(a) The Association shall provide financing to further development
+in the less-developed areas of the world included within the
+Association's membership.
+(b) Financing provided by the Association shall be for purposes
+which in the opinion of the Association are of high developmental
+priority in the light of the needs of the area or areas concerned and,
+except in special circumstances, shall be for specific projects.
+(c) The Association shall not provide financing if in its opinion
+such financing is available from private sources on terms which are
+reasonable for the recipient or could be provided by a loan of the type
+made by the Bank.
+(d) The Association shall not provide financing except upon the
+recommendation of a competent committee, made after a careful study
+of the merits of the proposal. Each such committee shall be appointed
+by the Association and shall include a nominee of the Governor or
+Governors representing the member or members in whose territories
+the project under consideration is located and one or more members.
+of the technical staff of the Association. The requirement that the
+committee include the nominee of a Governor or Governors shall not
+apply in the case of financing provided to a public international or
+regional organization.
+(e) The Association shall not provide financing for any project if
+the member in whose territories the project is located objects to such
+financing, except that it shall not be necessary for the Association to
+assure itself that individual members do not object in the case of
+financing provided to a public international or regional organization.
+f The Association shall impose no conditions that the proceeds
+of its financing shall be spent in the territories of any particular member
+or members. The foregoing shall not preclude the Association from
+complying with any restrictions on the use of funds imposed in accord
+ance with the provisions of these Articles, including restrictions attached
+to supplementary resources pursuant to agreement between the
+Association and the contributor.
+(g The Association shall make arrangements to ensure that the
+proceeds of any financing are used only for the purposes for which
+the financing was provided, with due attention to considerations of
+economy. efficiency and competitive international trade and without
+regard to political or other non-economic influences or considerations.
+h) Funds to be provided under any financing operation shall be
+made available to the recipient only to meet expenses in connection
+with the project as they are actually incurred.
+
+INTERNATIONAL DEVELOPMENT ASSOCIATION
+AGREEMENT
+SEcrioN 2. Form and Terms of Financing
+a Financing by the Association shall take the form of loans. The
+Association may,however, provide other financing,either-
+(i out of funds subscribed pursuant to Article III, section 1,
+and funds derived therefrom as principal, interest or other
+charges, if the authorization for such subscriptions expressly
+provides for such financing; or
+(ii in special circumstances, out of supplementary resources
+furnished to the Association, and funds derived therefrom
+as principal, interest or other charges, if the arrangements
+under which such resources are furnished expressly authorize
+such financing.
+(b) Subject to the foregoing paragraph, the Association may pro-
+vide financing in such forms and on such terms as it may deem
+appropriate, having regard to the economic position and prospects
+of the area or areas concerned and to the nature and requirements
+of the project.
+c The Association may provide financing to a member, the
+government of a territory included within the Association's member-
+ship, a political subdivision of any of the foregoing, a public or private
+entity in the territories of a member or members, or to a public
+international or regional organization.
+(d) In the case of a loan to an entity other than a member,
+the Association may, in its discretion, require a suitable governmental
+or other guarantee or guarantees.
+(e) The Association, in special cases, may make foreign exchange
+available for local expenditures.
+SEcrion 3. Modifications of Terms of Financing
+The Association may, when and to the extent it deems appropriate
+in the light of all relevant circumstances, including the financial and
+economic situation and prospects of the member concerned, and on
+such conditions as it may determine, agree to a relaxation or other
+modification of the terms on which any of its financing shall have been
+provided.
+Secrion 4. Cooperation with Other International Organizations and
+Members Providing Development Assistance
+The Association shall cooperate with those public international
+organizations and members which provide financial and technical assist-
+ance to the less-developed areas of the world.
+SEcrioN 5.Miscellaneous Operations
+In addition to the operations specified elsewhere in this Agreement,
+the Association may:
+(i) borrow funds with the approval of the member in whose
+currency the loan is denominated;
+i
+guarantee securities in which it has invested in order to
+facilitate their sale;
+
+AGREEMENT
+(ii) buy and sell securities it has issued or guaranteed or in which
+it has invested;
+(iv) in special cases, guarantee loans from other sources for.
+purposes not inconsistent with the provisions of these Articles;
+(v) provide technical assistance and advisory services at the
+request of a member;and
+(vi) exercise such other powers incidental to its operations as
+shall be neccssary or desirable in furtherance of its purposes..
+Secrion 6. Political Activity Prohibited
+The Association and its officers shall not interfere in the political
+affairs of any member;nor shall they be influenced in their decisions
+by the political character of the member or members concerned. Only.
+economic considerations shall be relevant to their decisions, and these
+considerations shall be weighed impartially in order to achieve the
+purposes stated in this Agreement..
+ARTICLE VI
+Organization and Management
+SEcrion 1. Structure of the Association
+The Association shall have a Board of Governors, Executive Direc
+tors, a President and such other offcers and staff to perform such
+duties as the Association may determine.
+SEcrion 2.Board of Governors
+(a) All the powers of the Association shall be vested in the Board
+of Governors.
+6 Each Governor and Alternate Governor of the Bank appointed
+by a member of the Bank which is also a member of the Association
+shall ex officio be a Governor and Alternate Governor, respectively,
+of the Association. No Alternate Governor may vote except in the
+absence of his principal. The Chairman of the Board of Governors
+of the Bank shall ex officio be Chairman of the Board of Governors
+of the Association except that if the Chairman of the Board of
+Governors of the Bank shall represent a state which is not a member
+of the Association, then the Board of Governors shall select one of
+the Governors as Chairman of the Board of Governors. Any Governor
+or Alternate Governor shall cease to hold office if the member by which
+he was appointed shall cease to be a member of the Association.
+c The Board of Governors may delegate to the Executive Directors
+authority to exercise any of its powers, except the power to:
+ admit new members and determine the conditions of their
+admission;
+(ii) authorize additional subscriptions and determine the terms
+and conditions relating thereto;
+(iii) suspend a member;.
+(iv) decide appeals from interpretations of this Agreement given
+by the Executive Directors;
+[The inclusion of this page is autborized by L.N. 480/1973]
+
+INTERNATIONAL DEVELOPMENT ASSOCIATION
+AGREEMENT
+(v) make arrangements pursuant to section 7 of this Article to
+cooperate with other international organizations (other than
+informal arrangements of a temporary and administrative
+character);
+(vi) decide to suspend permanently the operations of the Asso-
+ciation and to distribute its assets;
+(vii) determine the distribution of the Association's net income
+pursuant to section 12 of this Article; and
+(viii) approve proposed amendments to this Agreement..
+d The Board of Governors shall hold an annual meeting and such
+or called by the Executive Directors.
+(e) The annual meeting of the Board of Governors shall be held
+in conjunction with the annual meeting of the Board of Governors
+of the Bank.
+() A quorum for any meeting of the Board of Governors shall be
+a majority of the Governors, exercising not less than two-thirds of
+the total voting power.
+g The Association may by regulation establish a procedure whereby
+the Executive Directors may obtain a vote of thc Governors on a
+specific question without calling a meeting of the Board of Governors.
+h The Board of Governors, and the Executive Directors to the
+extent authorized, may adopt such rules and regulations as may be
+necessary or appropriate to conduct the business of the Association.
+ Governors and Alternate Governors shall serve as such without
+compcnsation from the Association.
+SECTION 3. Voting
+(a) Each original member shall, in respect of its initial subscription,
+have 500 votes plus one additional vote for each $5,000 of its initial
+subscription. Subscriptions other than initial subscriptions of original
+members shall carry such yoting rights as the Board of Governors shall
+determine pursuant to the provisions of Article II, section 1b) or
+Article III, section 1b and c)as the case may be. Additions to
+resources other than subscriptions under Article il, section 1b) and
+additional subscriptions under Article III, section 1, shall not carry
+voting rights.
+b Except as otherwise specifically provided, all matters before
+the Association shall be decided by a majority of the votes cast..
+SEcTION 4. Executive Directors
+a The Executive Directors shall be responsible for the conduct
+of the general operations of the Association, and for this purpose shall
+to them by the Board of Governors.
+[Ihe inclusion of this page is authorized by L.N.480/1973]
+
+AGREEMENT
+b The Executive Directors of the Association shall be composed
+ex officio of each Exccutive Director of the Bank who shall have been
+(i) appointed by a member of the Bank which is also a member of the
+Association, or (ii) elected in an election in which the votes of at least
+one member of the Bank which is also a member of the Association
+shall have counted toward his election. The Alternate to each such
+Executive Director of the Bank shall ex officio be an Alternate Director
+of the Association. Any Director shall cease to hold office if the member
+by which he was appointed, or if all the members whose votes counted
+toward his election, shall cease to be members of the Association.
+(c) Each Director who is an appointed Executive Director of the
+Bank shall be entitled to cast the number of votes which the member
+by which he was appointed is entitled to cast in the Association. Each
+Director who is an elccted Executive Director of the Bank shall be
+the Association whose votes counted toward his election in the Bank
+are entitled to cast in the Association. All the votes which a Director
+is entitled to cast shall be cast as a unit.
+(d) An Alternate Director shall have full power to act in the
+absence of the Director who shall have appointed him. When a
+Director is present, his Alternate may participate in meetings but shall
+not yote.
+(e) A quorum for any meeting of the Executive Directors shall be
+a majority of the Directors exercising not less than one-half of the total
+yoting power.
+() The Executive Directors shall meet as often as the business of
+the Association may require.
+(s) The Board of Governors shall adopt regulations under which
+a member of the Association not entitled to appoint an Executive
+Director of the Bank may send a representative to attend any meeting
+of the Executive Directors of the Association when a request made
+by, or a matter particularly affecting, that member' is under
+consideration.
+SEcrioN 5.President and Staff
+(a) The President of the Bank shall be ex officio President of the
+Association. The President shall be Chairman of the Executive
+Directors of the Association but shall have no vote except a deciding
+yote in case of an equal division. He may participate in meetings of
+the Board of Governors but shall not vote at such meetings.
+b The President shall be chief of the operating staff of the Asso-
+ciation. Under the direction of the Executive Directors he shall con-
+duct the ordinary business of the Association and under their general
+control shall be responsible for the organization, appointment and
+dismissal of the officers and staff. To the extent practicable, officers
+and staff of the Bank shall be appointed to serve concurrently as officers
+and staff of the Association.
+
+INTERNATIONAL DEVELOPMENT ASSOCIATION
+AGREEMENT
+c The President officers and staff of the Association, in the dis
+charge of their offices, owe their duty entirely to the Association and
+to no other authority. Each member of the Association shall respecl
+the international character of this duty and shall refrain from all
+attempts to influence any of them in the discharge of their duties.
+d In appointing officers and staff the President shall, subject to
+the paramount importance of securing the highest standards of
+efficiency and of technical competence, pay due regard to the importance
+of recruiting personnel on as wide a geographical basis as possible.
+SEcrion 6. Relationship to the Bank
+a The Association shall be an entity separate and distinct from
+the Bank and the funds of the Association shall be kept separate and
+apart from those of the Bank. The Association shall not borrow from
+or lend to the Bank, except that this shall not preclude the Association
+from investing funds not needed in its financing operations in obligations
+of the Bank
+b The Association may make arrangements with the Bank re-
+garding facilities, personnel and services and arrangements for
+reimbursement. of administrative expenses paid in the first instance
+by either organization on behalf of the other.
+c) Nothing in this Agreement shall make the Association liable for
+the acts or obligations of the Bank, or the Bank liable for the acts or
+obligations of the Association.
+Secrion 7. Relations with Other International Organizations
+The Association shall enter into formal arrangements with the United
+Nations and may enter into such arrangements with other public
+international organizations having specialized responsibilities in related
+fields.
+SEcrION 8.Location ot Offices
+The principal office of the Association shall be the principal office
+of the Bank.' The Association may establish other offices in the terri-
+tories of any member.
+SECTION 9.Depositories
+Each member shall designate its central bank as a depository in
+which the Association may keep holdings of such member's currency
+or other assets of the Association, or, if it has no central bank, it shall
+designate for such purpose such other institution as may be acceptable
+to the Association. In the absence of any different designation, the
+depository designated for the Bank shall be the depository for the
+Association.
+SECTiON 10. Channel of Communication
+Each member shall designate an appropriate authority with which
+the Association may communicate in connection with any matter
+arising under this Agreement. In the absence of any different designa-
+tion, the channel of communication designated for the Bank shall be
+the channel for the Association.
+
+AGREEMENT
+SEcTion 11. Publication of Reports and Provision of Information
+a The Association shall publish an annual report containing an
+audited statement of its accounts and shall circulate to members at
+appropriate intervals a summary statement of its financial position and
+of the results of its operations.
+b The Association may publish such other reports as it decms
+desirable to carry out its purposes.
+c Copies of all reports, statements and publications made under
+this section shall be distributed to members.
+SECriON 12.Disposition of Net Income
+The Board of Governors shall determine from time to time the.
+disposition of the Association's net income, having due regard to
+provision for reserves and cortingencies.
+ARTICLE VII.
+Witndrawal;Suspension of Membership;Suspension of Operations
+Secrion 1. Withdrawal by Members
+Any member may withdraw from membership in the Association at
+any time by transmitting a notice in writing to the Association at its
+principal office. Withdrawal shall become effective upon the date such
+notice is received.
+Secrion 2. Suspension of Membership
+(a) If a member fails to fulfil any of its obligations to the Asso-
+ciation, the Association may suspend its membership by decision of
+a majority of the Governors, exercising a majority of the total voting
+power. The member so suspended shall automatically cease to be a
+member one year from the date of its suspension unless a decision is
+taken by the same majority to restore the member to good standing.
+b While under suspension, a member shall not be entitled to
+exercise any rights under this Agreement except the right of with-
+drawal, but shall remain subject to all obligations.
+Secrion 3. Suspension or Cessation of Membership in the Bank
+Any member which is suspended from membership in, or ceases to
+be a member of, the Bank shall automatically be suspended from
+membership in, or cease to be a member of, the Association, as the
+case may be.
+Secrion 4. Rights and Duties of Governments Ceasing to be
+Members
+a When a government ceases to be a member,it shall have no
+rights under this Agreement except as provided in this section and
+in Article X c), but it shall, except as in this section otherwisc
+provided, remain liable for all financial obligations undertaken by it
+to the Association, whether as a member, borrower, guarantor or other-.
+wise.
+
+INTERNATIONAL DEVELOPMENT ASSOCIATION
+AGREEMENT
+h When a government ceases to be a member, the Association
+and the government shall proceed to a settlement of accounts. As part
+of such settlement of accounts, the Association and the government
+may agree on the amounts to be paid to the government on account of
+its subscription and on the time and currencies of payment. The term
+subscription" when used in relation to any member government shall
+for the purposes of this Article be deemed to include both the initial
+subscription and any additional subscription of such member govern-
+ment.
+(c) If no such agreement is reached within six months from the date.
+when the government ceased to be a member, or such other time as may
+be agreed upon by the Association and the government, the following
+provisions shall apply :.
+(i) The government shall be relieved of any further liability to
+the Association on account of its subscription, except that the
+government shall pay to the Association forthwith amounts
+due and unpaid on the date when the government ceased to
+be a member and which in the opinion of the Association are
+needed by it to meet its commitments as of that date under
+its financing operations.
+(ii) The Association shall return to the government funds paid
+in by the government on account of its subscription or derived
+therefrom as principal repayments and held by the Association
+on the date when the government ceased to be a member,
+except to the extent that in the opinion of the Association such
+funds will be needed by it to meet its commitments as of that
+date under its financing operations.
+(iii) The Association shall pay over to the government a pro rata
+share of all principal repayments received by the Association
+after the date on which the government ceases to be a
+member on loans contracted prior thereto, except those made
+out of supplementary resources provided to the Association.
+under arrangements specifying special liquidation rights.
+Such share shall be such proportion of the total principal
+amount of such loans as the total amount paid by the
+government on account of its subscription and not returned to
+it pursuant to clause (ii above shall bear to the total amount
+shall have been used or in the opinion of the Association will
+be needed by it to meet its commitments under its financing
+operations as of the date on which the government ceases to
+be a member. Such payment by the Association shall be made
+in instalments when and as such principal repayments are.
+received by the Association, but not more frequently than
+annually. Such instalments shall be paid in the currencies
+received by the Association except that the Association may
+in its discretion make payment in the currency of the govern-
+ment concerned.
+
+AGREEMENT
+(iv) Any amount due to the government on account of its sub-
+scription may be withheld so long as that government, or
+the government of any territory included within its member-
+ship,or any political subdivision or any agency of any of the
+foregoing remains liable, as borrower or guarantor, to the
+Association, and such amount may, at the option of the
+Association, be applied against any such liability as it matures.
+(v) In no event shall the government receive under this para-
+graph c an amount exceeding, in the aggregate, the lesser
+of the two following: a the amount paid by the government
+on account of its subscriptionor (b) such proportion of the
+net assets of the Association as shown on the books of the
+Association as of the date on which the government ceased
+to be a member, as the amount of its subscription shall bear
+to the aggregate amount of its subscriptions of all members.
+vi) All calculations required hereunder shall be made on such
+basis as shall be reasonably determined by the Association.
+(d) *In no event shall any amount due to a government under this
+section be paid until six months after the date upon which the govern-
+ment ceases to be a member. If within six months of the date upon
+operations under section 5 of this Article, all rights of such government
+shall be determined by the provisions of such section 5 and such govern-
+ment shall be considered a member of the Association for purposes
+of such section 5, cxcept that it shall have no voting rights.
+Secrion 5. Suspension of Operations and Settlement of Obligations
+a The Association may permanently suspend its operations by
+vote of a majority of the Governors exercising a majority of the total
+voting power. After such suspension of operations the Association
+shall forthwith cease all activities, except those incident to the orderly
+realization, conservation and preservation of jis assets and settlement
+of its obligations. Until final settlement of such obligations and
+distribution of such assets,the Association shall remain in existence
+and all mutual rights and obligations of the Association and its members
+shall be made to members except as in this Section provided.
+b No distribution shall be made to members on account of their
+subscriptions until all liabilities to creditors shall have been discharged
+or provided for and until the Board of Governors, by vote of a
+majority of the Governors exercising a majority of the total voting
+power, shall have decided to make such distribution.
+(c) Subject to the foregoing, and to any special arrangements for
+the disposition of supplementary resources agreed upon in connection
+with the provision of such resources to the Association, the Associa-
+tion shall  distribute its assets to members pro rata in proportion to
+
+INTERNATIONAL DEVELOPMENT ASSOCIATION
+AGREEMENT
+amounts paid in by them on account of their subscriptions. Any
+distribution pursuant to the foregoing provision of this paragraph (c)
+shall be subject, in the case of any member, to prior settlement of all
+outstanding claims by the Association against such member. Such
+distribution shall be made at such times, in such currencies, and in
+cash or other assets as the Association shall deem fair and equitable.
+Distribution to the several members need not be uniform in respect
+of the type of assets distribuled or of the currencies in which they are
+expressed,
+(d) Any member receiving assets distributed by the Association
+respect to such assets as the Association enjoyed prior to their
+distribution.
+ARTICLE VII
+Status, Immunities and Privileges
+SEcrion 1. Purposes of Article
+To enable the Association to fulfil the functions with which it is
+entrusted, the status, immunities and privileges provided in this Article
+shall be accorded to the Association in the territories of each member.
+SEcrioN 2. Status of the Association
+The Association shall possess full juridical personality and, in par-
+ticular, the capacity:
+(ito contract;
+(ii) to acquire and dispose of immovable and movable property;
+(ii to institute legal proceedings.
+Secrion 3. Position of the Association with Regard to Judicial
+Process
+Actions may be brought against the Association only in a
+court of competent jurisdiction in the territories of a member in which
+the Association has an office,has appointed an agent for the purpose of
+accepting service or notice of process, or has issued or guaranteed
+securities. No actions shall, however, be brought by members or
+persons acting for or deriving claims from members. The property
+and assets of the Association shall, wheresoever located and by whom-
+soever held, be immune from all forms of seizure, attachment or
+execution before the delivery of final judgment against the Association.
+SEcrioN 4. Immunity of Assets from Seizure
+Property and assets of the Association, wherever located and by
+whomsoever held, shall be immune from search, requisition, confisca-
+tion, expropriation or any other form of seizure by executive or legisla-
+tive action.
+SecTION 5.Immunity ofArchives
+The archives of the Association shall be inviolable
+SEcrioN 6. Freedom of Assets from Restrictions
+To the extent necessary to carry out the operations provided for in
+
+AGREEMENT
+this Agreement and subject to the provisions of this Agreement. all
+property and assets of the Association shall be free from restrictions,
+regulations, controls and moratoria of any nature.
+SEcrioN 7. Privilege for Communications
+The official communications of the Asscciation shall be accorded by
+each member the same treatment that it accords to the official com-
+munications of other members.
+SEcrion 8. Immunities and Privileges of Officers and Employees
+All Governors, Executive Directors, Alternates, officers and em-
+ployees of the Association,
+(i) shall be immune from legal process with respect to acts
+performed by them in their oflicial capacity except when the
+Association waives this immunity;
+(ii) not being local nationals, shall be accorded the same immuni-.
+ties from immigration restrictions, alien registration require-
+ments and national service obligations and the same facilities
+as regards exchange restrictions as are accorded by members
+to the representatives, officials, and employees of comparable
+rank of other members;
+(iii) shall be granted the same treatment in respect of travelling
+facilities as is accorded by members to representatives,
+officials and employees of comparable rank of other members.
+SECrION 9. Immunities from Taxution
+a The Association, its assets, property, income and its operations
+and transaction authorized by this Agreement, shall be immune from
+all taxation and from all customs duties. The Association shall also be
+immune from liability for the collection or payment of any tax or duty.
+b No tax shall be levied on or in respect of salaries and emolu-
+ments paid by the Association to Executive Directors, Alternates,
+officials or employees of the Association who are not local citizens,
+local subjects, or other local nationals.
+security issued by the Association (including any dividend or interest
+thereon) by whomsoever held,
+(i) which discriminates against such obligation or security solely
+because it is issued by the Association; or
+(ii) if the sole jurisdictional basis for such taxation is the place or
+currency in which it is issued. made payable or paid, or the
+location of any office or place of business maintained by the
+Association.
+(d) No taxation of any kind shall be levied on any obligation or
+security guaranteed by the Association (including any dividend or
+interest therecn) by whomsoever held,
+
+INTERNATIONAL DEVELOPMENT ASSOCIATION
+AGREEMENT
+ which discriminates against such obligation or security solely
+because it is guaranteed by the Association; or
+(ii) if the sole jurisdictional basis for such taxation is the loca-
+tion of any office or place of business maintained by the
+Association.
+SEcTION 10. Application of Article
+Each member shall take such action as is necessary in its own terri-
+tories for the purpose of making effective in terms of its own law the
+principles set forth in this Article and shall inform the Association of
+the detailed action which it has taken.
+ARTICLE IX
+Amendments
+(a) Any proposal to introduce modifications in this Agreement,
+whether emanating from a member, a Governor or the Executive
+Directors, shall be communicated to the Chairman of the Board of
+Governors who shall bring the proposal before the Board. If the
+proposed amendment is approved 'by the Board, the Association shall,
+by circular letter or telegram, ask all members whether they accept
+the proposed amendment. When three-fifths of the members, having
+four-fftbs of the total yoting power, haye accepted the proposed
+amendments, the Association shall certify the fact by formal commu-
+nication addressed to all members.
+(b) Notwithstanding (a) above, acceptance by all members is
+required in the case of any amendment modifying.
+( the right to withdraw from the Association provided in
+Article VII, Section 1:
+(ii) the right secured by Article III, Section 1 (c):
+(ii) the limitation on liability provided in Article II, Section 3.
+(c) Amendments shall enter into force for all members three months
+after the date of the formal communication unless a shorter period is
+specified in the circular letter or telegram.
+ARTICLE X
+Interpretation and Arbitration
+(a) Any question of interpretation of the provisions of this Agree-
+any members of the Association shall be submitted to the Executive
+Directors for their decision. If the question particularly affects any
+member of the Association not entitled to appoint an Executive
+Director of the Bank, it shall be entitled to representation in accord-.
+ance with Article VI, Section 4 (g).
+b In any case where the Executive Directors have given a decision
+under (a above, any member may require that the question be referred
+to the Board of Governors, whose decision shall be final. Pending the
+
+AGREEMENT
+result of the reference to the Board of Governors, the Association may,
+so far as it deems necessary, act on the basis of the decision of
+the Executive Directors.
+(c) Whenever a disagreement arises between the Association and a
+country which has ceased to be a member,or between the Association
+and any member during the permanent suspension of the Association,
+such disagreement shall be submitted to arbitration by a tribunal of
+three arbitrators, one appointed by the Association, another by the
+country involved and an umpire who, unless the parties otherwise agree,
+shall be appointed by the President of the International Court of Justice
+or such other authority as may have been prescribed by regulation
+adopted by the Association. The umpire shall have full power to settle
+all questions of procedure in any case where the parties are in disagree
+ment with respect thereto.
+ARTICLE XI
+Final Provisions
+SECTION 1.Entry into Force
+This Agreement shall enter into force when it has been signed on
+behalf of governments whose subscriptions comprise not less than
+sixty-five per cent of the total subscriptions set forth in Schedule A and
+when the instruments referred to in Section 2 (a of this Article have
+enter into force before September 15,1960.
+SECTION 2.Signature
+(a) Each government on whose behalf this Agreement is signed
+shall deposit with the Bank an instrument setting forth that it has
+accepted this Agreement in accordance with its law and has taken alld
+steps necessary to enable it to carry out all of its obligations under
+this Agreement.
+b Each government shall become a member of the Association
+as from the date of the deposit on its behalf of the instrument referred
+to in paragraph (a) above except that no government shall become a.
+member before this Agreement enters into force under Section 1 of this
+Article.
+c This Agreement shall remain open for signature until the close
+of business on December 31,1960,at the principal office of the Bank,
+on behalf of the governments of the states whose names are set forth
+in Schedule A,provided that, if this Agreement shall not have entered
+into force by that date,the Executive Directors of the Bank may extend
+the period during which this Agreement shall remain open for signature.
+by not more than six months.
+d After this Agreement shall have entered into force, it shall be
+Section 1 b.
+
+INTERNATIONAL DEVELOPMENT ASSOCIATION
+AGREEMENT
+SEcrioN 3. Territorial Application
+By its signature of this Agreement, each government accepts it both
+on its own behalf and in respect of all territories for whose international
+relations such government is responsible except those which are
+excluded by such government by written notice to the Association.
+SEcrioN 4. Inauguration of the Association
+(a) As soon as this Agreement enters into force under Section 1
+of this Article the President shall call a meeting of the Executive
+Directors.
+6 The Association shall begin operations on the date when such
+meeting is held.
+c Pending the first meeting of the Board of Governors, the
+Executive Directors may exercise all the powers of the Board of
+Governors except those reserved to the Board of Governors under
+this Agreement.
+SEcTION 5.Registration
+The Bank is authorized to register this Agreement with the Secretariat
+of the United Nations in accordance with Article 102 of the Charter
+of the United Nations and the Regulations thereunder adopted by the
+General Assembly.
+Done at Washington, in a single copy which shall remain deposited
+in the archives of the International Bank for Reconstruction and
+Development, which has indicated by its signature below its agree-
+ment to act as depository of this agreement, to register this Agree-
+ment with the Secretariat of the United Nations and to notify all
+governments whose names are set forth in Schedule A of the date when
+this Agreement shall have entered into force under Article XI, Section
+1 hereof.
+SCHEDULE AINITIAL SUBSCRIPTIONS
+US.$ Millions)*
+PART I
+Australia
+20.18
+Japan
+33.59
+Austria
+5.04
+Luxembourg
+1.01
+Belgium
+22.70
+Netherlands
+27.74
+Canada
+37.83
+Norway
