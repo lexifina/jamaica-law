@@ -1,0 +1,3 @@
+THE BILLS OF LADING ACT
+Cap.41.
+[5th February, 1872.]
