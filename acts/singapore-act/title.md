@@ -1,0 +1,4 @@
+THE SINGAPORE ACT
+Act
+28 of 1967.
+[9th August, 1965.]
