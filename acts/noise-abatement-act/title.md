@@ -1,0 +1,4 @@
+THE NOISE ABATEMENT ACT
+Act
+7 of 1997.
+[26th March, 1997.]
