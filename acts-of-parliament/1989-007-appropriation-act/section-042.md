@@ -1,0 +1,3 @@
+42. Ministry of Education
+886,935,000
+...
