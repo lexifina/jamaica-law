@@ -1,0 +1,5 @@
+THE FLOGGING REGULATION ACT
+APPROVAL OF INSTRUMENT
+(under section 5
+Approval of Instrument
+L.N.19/65
