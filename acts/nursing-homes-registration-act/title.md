@@ -1,0 +1,7 @@
+THE NURSING HOMES REGISTRATION ACT
+Cap. 263.
+Act
+7 of 2004
+7of2011
+Sch.
+[28th June, 1934.]
