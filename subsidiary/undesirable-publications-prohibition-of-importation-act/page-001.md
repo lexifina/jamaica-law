@@ -1,0 +1,8 @@
+THE UNDESIRABLE PUBLICATIONS (PROHIBITION OF
+IMPORTATION) ACT
+ORDER
+(under section 3)
+The Prohibited Publications Order, 1965
+L.N. 279/65
+215/56
+616
