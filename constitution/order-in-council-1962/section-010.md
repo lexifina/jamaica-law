@@ -1,0 +1,5 @@
+# Section 10: First Cabinet
+
+10.—(1) The person who, immediately before the commencement of this Order, holds the office of Premier shall, as from that time hold office as Prime Minister as if he had been appointed thereto under section 70 of the Constitution; the persons who, immediately before the commencement of this Order, are members of the House of Representatives and hold office as other Ministers shall, as from that time, similarly hold the like offices under the Constitution; and references in the Constitution to the Cabinet shall be construed accordingly.
+
+(2) Where any Minister who holds office as from the commencement of this Order under the provisions of the preceding subsection is, by virtue of a direction given under the existing Orders, charged immediately before the commencement of this Order with responsibility for any subject or department, he shall be deemed as from the commencement of this Order to have been charged with the responsibility for the corresponding subject or department of government under subsection (1) of section 77 of the Constitution.

@@ -68,3 +68,5 @@ the amending Act prints them:
 | schedule-03 | Commissions of Enquiry Law to | Commissions of Enquiry Act to | official consolidation |
 | schedule-03 | provisions of the Law shall not apply, that is say | provisions of the Act shall not apply, that is to say | official consolidation |
 | schedule-03 | under the Law shall | under the Act shall | official consolidation |
+
+The rest of the Order in Council (preamble, sections 1 to 22 and the First Schedule): [order-in-council-1962/](order-in-council-1962/README.md).

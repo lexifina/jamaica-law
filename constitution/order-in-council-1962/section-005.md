@@ -1,0 +1,3 @@
+# Section 5: Finance
+
+5. Without prejudice to the provisions of the preceding section and for the avoidance of doubt, it is hereby declared that any resolution of the House of Representatives passed before the appointed day and any law enacted by the Legislature before that day (whether such resolution was passed or such law enacted before or after the making of this Order) may have effect for the purposes of section 117 of the Constitution as if they were respectively a resolution of the House of Representatives established by the Constitution or a law enacted by the Parliament so established.
