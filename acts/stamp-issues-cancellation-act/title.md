@@ -1,0 +1,5 @@
+THE STAMP ISSUES (CANCELLATION) ACT
+Cap. 367.
+Law
+36 of 1961.
+[2nd May, 1940.]
