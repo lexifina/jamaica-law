@@ -1,0 +1,2 @@
+29.
+Powers which may be exercised by a Judge of the Court.

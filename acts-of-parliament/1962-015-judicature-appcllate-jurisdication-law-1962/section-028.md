@@ -1,0 +1,3 @@
+28.
+Admission' 'of appellant to bail, and custody when attending
+Court of Appeal.
