@@ -1,0 +1,4 @@
+THE KINGDOM OF TONGA ACT
+Act
+400f1971
+[4th June, 1970.]
