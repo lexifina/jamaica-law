@@ -1,0 +1,1 @@
+44. Duties as to qualified acceptances.

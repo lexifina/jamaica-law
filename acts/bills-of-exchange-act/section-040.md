@@ -1,0 +1,1 @@
+40. Time for presenting bill payable after sight.
