@@ -1,0 +1,1 @@
+12. Omission of date in bill payable after date.

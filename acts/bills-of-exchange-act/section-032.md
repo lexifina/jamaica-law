@@ -1,0 +1,1 @@
+32. Requisites of a valid indorsement.

@@ -1,0 +1,1 @@
+5. Effect where different parties to bill are the same person.

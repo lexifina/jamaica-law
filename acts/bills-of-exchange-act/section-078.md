@@ -1,0 +1,1 @@
+78. Crossing a material part of cheque.

@@ -1,0 +1,1 @@
+16. Optional stipulations by drawer or indorser.
