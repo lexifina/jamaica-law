@@ -1,0 +1,8 @@
+THE EMPLOYMENT AGENCIES REGULATION ACT
+REGULATION
+(under section 16)
+The Employment Agencies Regulation, 1957
+L.N.254/57
+229/74
+55/2010
+66/2010
