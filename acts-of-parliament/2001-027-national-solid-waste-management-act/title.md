@@ -1,0 +1,4 @@
+ACT, 2001
+(Act 27 of 2001)
+ARRANGEMENT OF SECTIONS
+PART I. Preliminary
