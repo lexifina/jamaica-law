@@ -1,0 +1,3 @@
+(Act 3 of 1980)
+ARRANGEMENT OF SECTIONS
+Preliminary

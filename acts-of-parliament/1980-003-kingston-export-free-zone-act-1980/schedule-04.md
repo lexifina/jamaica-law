@@ -1,0 +1,8 @@
+FOURTH SCHEDULE
+(Section26)
+Food
+Beverages
+Cigarettes
+Tobacco
+Petroleum products.
+PRINTED BY THE GOVERNMENT PRINTER, DUKK STREET. KINGSTON.JAMAICA
