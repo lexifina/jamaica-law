@@ -1,0 +1,4 @@
+THE OCCUPIERS LIABILITY ACT
+Act
+24 of1969.
+[1st October, 1969.]
