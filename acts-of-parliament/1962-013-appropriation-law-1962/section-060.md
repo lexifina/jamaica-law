@@ -1,0 +1,7 @@
+60. Public Works Recurrent
+1,854,350
+309,280
+Total
+38,424,817
+1,967,958
+PRINTED BY THE GOveRnmeNT PRInTER. DUKE STreET. KingStON. JAMAICA. W.I.
