@@ -1,0 +1,3 @@
+THE HOTELKEEPER'S LIABILITY ACT
+Cap. 151.
+[28th September, 1950.]
