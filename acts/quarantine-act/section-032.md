@@ -1,0 +1,7 @@
+32. Nothing in these Regulations shall render liable to detention,
+mails.
+disinfection or destruction or shall affect any article forming part of
+any mail (other than parcel mail) conveyed under the authority of
+the Postmaster-General or of the postal administration of any other
+Government.
+Certificates.

@@ -1,0 +1,18 @@
+19. A Health Officer may, in relation to any ship arriving in or General
+lying in a port of the Island (whether the ship has come from a foreign powers.
+port or otherwise-
+
+QUARANTINE
+a) medically inspect the crew and passengers;
+b detain any such persons for medical examination;
+(c) prohibit any such persons from leaving the ship save upon
+such specified conditions as appear to the Health Officer to
+be reasonably necessary to prevent the spread of infection;
+(d) require the master to take or assist in taking such steps as,.
+in the opinion of the Health Officer, are reasonably necessary
+for preventing the spread of infection by any such person, for
+the destruction of vermin, and for the removal of conditions
+in the ship likely to convey infection, including conditions
+the existence of which might facilitate the harbouring of
+vermin.
+Duties of
