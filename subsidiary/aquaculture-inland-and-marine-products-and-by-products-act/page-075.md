@@ -1,0 +1,23 @@
+FIRST SCHEDULE
+Regulations4,81121,
+2and3,132and3
+FORMI
+1461and 162
+Stamp ofCompetent luthority
+STAMPOF THE COMPETENT
+AUTHORITY
+LNDER IHE
+AQUACULTURE, INLANDAND
+MARINE PRODUCTSAND BY-PRODUCTS
+UNSPECHION.LICENSINGAND
+EXPORTACT
+FORM2
+Inspector's Identification Card
+THE AQUACULTURE, INLAND AND MARINE PRODUCTS AND BY-PRODUCTS
+INSPECTION,LICENSING AND EXPORT)ACT
+Inspector's Identification Card
+Photograph of Inspector
+Name ot Inspector
+Identitication No
+Date of Issue
+\uthorized Signature
