@@ -1,0 +1,11 @@
+1.06
+Iceland
+...
+0.10
+...
+Brazil
+18.83
+India
+...
+40.35
+Burma.
