@@ -1,0 +1,1 @@
+73. Total loss.
