@@ -1,0 +1,82 @@
+FIRST SCHEDULE,COntd,
+(Paragraph 2)
+First Column
+Second Column
+Third Column
+THE LAW
+Pages authorized to be
+Pages authorized to be
+Acts
+removed (inclusive)
+inserted (inclusive)
+The Land Taxation (Relief) Act
+31-32
+31-32
+The Law Revision Act
+11-12, 17-18, 19-20,21-2223-24,25-26,
+11-12, 17-18, 19-20,21-22, 23-24, 25-26,
+ REVISION (AUTHORIZED PAGES) ORDER, 1979
+27-28,35-36
+27-28,35-36
+[The inclusion
+The National Insurance Act
+5-6,11-12,13-1415-16,19-20,21-22
+5-6,11-1213-1415-16,19-20,21-22
+23-2425-2627-2829-3059-6071-72,
+23-2425-2627-28,29-30,59-6071-
+73-7489-9099-100
+72,73-74,89-90,99-100
+The Oaths Act
+3-49-10
+3-4,9-10
+The Parish Councils Act
+13-14,95-96
+13-14.95-96
+The Post Office Act
+5-611-1213-14,15-16,17-18,19-20
+5-6,11-12,13-1415-16,17-18,19-20
+The Provident Fund Act
+61-62,65-66,67-68,69-70
+61-6265-66,67-68,68.01-68.02,69-70
+this
+The Rent Restriction Act
+3-437-38,39-40
+3-4,37-38,39-40
+The Retail Sales Tax Act
+25
+25-26
+page
+The Road Traffic Act
+11-12,123-124
+11~12, 123-124
+The Stamp Duty Act
+59~60
+59-60
+The Sugar Industry Control Act
+5-6,11-12
+5-6,11-12
+authorized by L.N.127/1980]
+The Trade Act
+3-411-12,13-14
+3-4,11-12,13-14
+SECOND SCHEDULE
+Paragraph 3
+Chronological Table
+CLV-CLVI
+CLV-CLVI
+CCLXIX-CCLXX
+CCLXIX-CCLXX
+CCLXXVII-CCLXXVIII
+CCLXXVII-CCLXXVIII
+CCLXXXV-CCLXXXVI
+CCLXXXV-CCLXXXVI
+CCLXXXIX~CCXC
+CCLXXXIX-CCXC
+CCXCI-CCXCII
+CCXCI-CCXCII
+CCXCV-CCXCVI
+CCXCV-CCXCVI
+CCXCIX-CCC
+CCXCIX-CCC
+CCCI
+CCCI-CCCI

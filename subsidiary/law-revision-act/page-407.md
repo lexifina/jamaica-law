@@ -1,0 +1,44 @@
+THE LAW REVISION (AUTHORIZED PAGES)
+ORDER.2010
+FIRST SCHEDULE,contd
+First Column
+Second Column
+Third Column
+Pages authorized
+New pages authorized
+to be removed
+to be inserted
+Acts
+(inclusive)
+(inclusive)
+The Representation of the
+7-8.11-12,17-18.39-40
+7-8.11-12.17-18.38.03
+People Act
+41-42,139-140
+38.04.39-40.41-42
+139-140
+The Scientific ResearchCouncil 3-45-67-8.11-12
+3-4,5-6,7-8.11-12
+Act
+The Sharing of Fortified
+1-2.3-4
+1-2,3
+Property Act
+The Chronological Table
+LXXXV-LXXXVI,
+LXXXV-LXXXVI.
+CCCXXIII-CCCXXIV,
+CCCXXIII-CCCXXIV,
+CCCXXVII-CCCXXVIII.
+CCCXXVII-
+CCCXXIX-CCCxXX,
+CCCXXVIII
+CCCXXXI-CCCXXXII,
+CCCXXIX-CCCXXX,
+CCCXLIII-CCCXLIV.
+CCCXLV-CCCXLVI,
+CCCXLIII-CCCXLIV,
+CCCXLVII
+CCCXLV-CCCXLVI,
+CCCXLVII-CCCXLVIII
