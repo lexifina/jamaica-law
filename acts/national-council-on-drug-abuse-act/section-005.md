@@ -1,0 +1,11 @@
+5.(1) Any member of the Council, other than the chair-
+mhnnn nn nnnnnnann ne nnnnn ain nnninn nnn nnn n nnn nnnne
+addressed to the Minister and transmitted through the
+chairman and from the date of the receipt by the Minister
+
+of such instrument such member shall cease to be a member
+of the Council
+(2) The chairman may at any time resign his office
+by instrument in writing addressed to the Minister and such
+resignation shall take effect as from the date of the receipt
+of such instrument by the Minister..
