@@ -1,0 +1,4 @@
+ACT, 1966
+(Act 22 of 1966)
+ARRANGEMENT OF SECTIONS
+PaRT I-Preliminary
