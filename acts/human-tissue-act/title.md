@@ -1,0 +1,6 @@
+THE HUMAN TISSUE ACT
+Acts
+12c192
+360f
+Sch.
+[24th August, 1972.]
