@@ -1,0 +1,7 @@
+Cap. 80.
+THE COUNTIES AND PARISHES ACT
+Law
+64 of 1960,
+10of2018
+[23rd April, 1867.]
+S. 22.
