@@ -1,0 +1,5 @@
+# Section 9: Clerks to Houses of Parliament and their staffs
+
+9.—(1) Any person who, immediately before the commencement of this Order holds office as Clerk or Deputy Clerk of the Legislative Council or of the House of Representatives shall, as from that time, hold the like office of Clerk or Deputy Clerk of the Senate or of the House of Representatives as if he had been appointed thereto under section 47 of the Constitution, and shall, until other provision is made in accordance with the provisions of that section, hold office on the same terms of service as applied to him immediately before the commencement of this Order.
+
+(2) Any other person who, immediately before the commencement of this Order holds an office on the staff of the Clerk of the Legislative Council or on the staff of the Clerk of the House of Representatives shall hold the like office on the staff of the Clerk of the Senate or on the staff of the Clerk of the House of Representatives as from that time as if he had been appointed thereto under section 47 of the Constitution.
