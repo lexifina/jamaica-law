@@ -1,0 +1,3 @@
+THE LAW REFORM (TORT-FEASORS) ACT.
+Cap. 214.
+[30th December, 1946.]
