@@ -1,0 +1,19 @@
+13.-(1) The Authority shall, as soon as practicable after
+report.
+the end of each financial year, cause to be made and trans-
+mit to the Minister a report dealing generally with the
+activities of the Authority during the preceding financial
+year, and containing such information relating to the pro-
+ceedings and policy of the Authority as can be made public
+without detriment to the interests of the Authority.
+(2) The Minister shall cause a copy of the report
+together with the annual statement of accounts and the
+auditor's report thereon to be laid on the Table of the House
+of Representatives and the Senate.
+(3) Copies of the Authority's report together with
+the annual statement of accounts and the auditors' report
+on that statement or on the accounts of the Authority shall
+be published in such manner as the Minister may direct and
+shall be made available to the public by the Authority at a
+reasonable price
+Power of
