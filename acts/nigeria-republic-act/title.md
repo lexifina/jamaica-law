@@ -1,0 +1,5 @@
+-
+THE NIGERIA REPUBLIC ACT
+Act
+31of 1964.
+[Ist October, 1963.]
