@@ -1,0 +1,4 @@
+3. This Act shall continue in force until the 30th day of.
+Act.
+June.1994
+PRINTED BY JAMAICA PRINTING SERVICES (1992 LTD..(GOVERNMENT PRINTERS).DUXE OTXGN.JAMAICA.
