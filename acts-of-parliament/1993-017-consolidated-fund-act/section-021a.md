@@ -1,0 +1,3 @@
+21A. Ministry of National Security
+and Justice, Capital ...
+427,600.0
