@@ -1,0 +1,1 @@
+12. Partial interest.
