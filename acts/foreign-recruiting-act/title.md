@@ -1,0 +1,7 @@
+THE FOREIGN RECRUITING ACT
+Cap.133.
+Act
+420f1969
+[12th March, 1875.]
+2ad and
+3cd Sc.
