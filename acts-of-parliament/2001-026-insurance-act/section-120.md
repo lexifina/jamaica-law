@@ -1,0 +1,1 @@
+120. Disclosure of pro rata condition of average.
