@@ -1,0 +1,3 @@
+13A.
+Ministry of Justice (Capital) ...
+8,086,000
