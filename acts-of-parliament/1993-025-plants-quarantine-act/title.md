@@ -1,0 +1,8 @@
+S.Gs
+9 sse~f
+G N. a>6/93 dk iA(93
+Mns#s Nste -
+THE PLANTS (QUARANTINE) ACT, 1993
+(Act 265 of 1993)
+ARRANGEMENT OF SECTIONS
+PART I. Preliminary
