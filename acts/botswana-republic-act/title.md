@@ -1,0 +1,4 @@
+THE BOTSWANA REPUBLIC ACT
+Act
+27of 1967.
+[30th September, 1966.]
