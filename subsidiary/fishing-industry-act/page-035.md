@@ -1,0 +1,6 @@
+THEFISHING (SPECIALFISHERY CONSERVATION AREA) REGULATIONS.2012
+THRD SCHEDULE.conId
+PARTII
+Map of Bogue Islunds lagoon Speciul Fishery C`onservution Area
+1.6 km boundary
+yN18 26.956 W 77 57.824
