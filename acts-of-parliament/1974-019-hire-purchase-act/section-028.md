@@ -1,0 +1,3 @@
+28.
+Effect of postponement of operation of an order for specific.
+delivery of goods to the owner.

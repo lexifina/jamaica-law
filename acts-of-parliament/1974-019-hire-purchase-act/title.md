@@ -1,0 +1,3 @@
+(Act 19 of 1974)
+ARRANGEMENT OF SECTIONS
+PART I---Preliminary
