@@ -1,0 +1,2 @@
+1. This Act may be cited as the Leprosy Act.
+Short title.
