@@ -1,0 +1,8 @@
+15. A person shall not be liable to be convicted of any
+tion.
+offence against this Act, or of any offence declared by any
+other enactment to be perjury or subornation of perjury, or
+to be punishable as perjury or subornation of perjury,
+solely upon the evidence of one witness as to the falsity of
+any statement alleged to be false.
+Proof of
