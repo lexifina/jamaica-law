@@ -1,0 +1,24 @@
+REGISTRATION.LICENSING AND REPORTING) REGULATIONS,2006
+FIRST SCHEDULE, cOntd.
+FSC Registration No.
+Period Ending
+ALLOCATION OF FUNDS AMONG INVESTMENT MANAGERS
+FSC60.50
+J$'000
+Name of Investment Manager
+Current Period
+Previous Period
+(01)
+(02)
+03)
+(001)
+(002)
+(003)
+(004)
+(005)
+(006)
+(007)
+(008)
+(009)
+Total 010
+FSC-P-60-2006

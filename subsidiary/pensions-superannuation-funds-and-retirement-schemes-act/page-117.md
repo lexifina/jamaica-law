@@ -1,0 +1,51 @@
+(REGISTRATION, LICENSING AND REPORTING)REGULATIONS, 2006
+FIRST SCHEDULE, cOntd.
+FUNOS/SCHEMES UNDER MANAGEMENTE
+FSC45.10
+Shano
+e as al
+Name
+(05)
+(02)
+(03)
+f00)
+t2oo
+-003)
+(004)
+(005)
+(006)
+(007)
+(008)
+(600)
+(010)
+(s10)
+(012)
+(10)
+(014)
+(sta)
+(0.6)
+(017
+(esa)
+(6s0)
+tocol
+(024)
+(022)
+(czo)
+(024)
+(025)
+(920)
+(027)
+(6c0)
+toral.
+(011)
+(zco)
+(cco)
+(034)
+(035)
+(036)
+(037)
+(9co)
+(030)
+(OP0)
+TOTALS
+FSCP45-2006
