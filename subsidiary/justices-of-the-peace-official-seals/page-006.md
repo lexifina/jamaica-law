@@ -1,0 +1,6 @@
+JUSTICES OF THE PEACE OFFICIAL SEALS REGULATIONS.2004
+FIRST SCHEDULE
+(Regulation 3)
+Official Seal of Justices of the Peace
+A12345
+mo
