@@ -1,0 +1,11 @@
+THE TRAVEL AGENCIES REGULATION ACT
+REGULATIONS
+(under section 23)
+The Travel Agencies Regulations, 1958
+L.N.255/58
+263/71
+16/72
+86c/86
+43'C/90
+53A/93
+46/99
