@@ -1,0 +1,8 @@
+THE FOREIGN GOVERNMENTS
+Law
+42 of 1955
+(LANDHOLDING) ACT
+Act
+42 of 1969
+3rd Sch.
+[8th September, 1955.]
