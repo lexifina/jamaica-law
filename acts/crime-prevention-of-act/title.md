@@ -1,0 +1,7 @@
+THE CRIME (PREVENTION OF)ACT
+Cap.305.
+Acts
+42of 1963
+9of1972
+Sch.,
+3rd Sch.
