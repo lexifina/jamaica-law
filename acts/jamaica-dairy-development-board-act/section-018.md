@@ -1,0 +1,10 @@
+18.(1) Subject to subsection (2), the Board may, after Dairycess.
+consultation with persons involved in the dairy sector, impose a.
+cess on trade in dairy products..
+(2) No cess imposed under subsection (1) shall have.
+any effect unless and until approved by the Minister by order.
+subject to such conditions, if any, as the Minister thinks.
+necessary.
+(3) The Board may, with the approval of the Minister,
+by order specify the rate and method of payment of the cess.
+PART III. Licensing Provisions

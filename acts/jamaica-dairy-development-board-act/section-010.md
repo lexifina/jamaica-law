@@ -1,0 +1,14 @@
+10.(1) The funds and resources of the Board shall consist Funds and
+of
+resources of
+Board.
+(a) such sums as may from time to time be placed at the
+disposal of the Board by Parliament,
+(b) sums derived from the imposition of the cess under
+section 18;and
+(c) all other sums and other property which may in any
+manner become payable to or vested in the Board in
+respect of any matter incidental to its functions.
+(2) The expense of the Board, including the re-
+muneration of members and employees shall be paid out of the
+funds of the Board
