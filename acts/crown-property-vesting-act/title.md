@@ -1,0 +1,6 @@
+THE CROWN PROPERTY (VESTING) ACT
+Law
+21 of 1960.
+Act
+[6th June, 1960.]
+23 of2013.
