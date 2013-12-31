@@ -1,0 +1,12 @@
+27.-- (1) In any proceedings for defamation, the claimant may seek Declaration.
+a declaration that the defendant is liable to the claimant in defamation.
+(2) The remedy of a declaration and the award of costs is
+available instead of damages where the claimant seeks only a declara-
+tion that the defendant is liable to the claimant in defamation.
+(3) Where, in any proceedings for defamation--
+(a) the claimant seeks only a declaration and costs; and
+b
+ the court makes the declaration sought,
+the claimant shall be awarded attorney-at-law and client costs against
+the defendant in the proceedings, unless the court orders otherwise.
+Correction
