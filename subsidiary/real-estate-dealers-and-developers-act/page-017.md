@@ -1,0 +1,16 @@
+THE REAL ESTATE (DEALERS AND DEVELOPERS)
+REGULATIONS,1988
+FORMC
+REEREEEEEEEEEREEPEEEEPEEEEEREET
+CERTIFICATE OF REGISTRATION
+REGISTRATION NO:
+DATE OF REGISTRATION:
+THIS IS TO CERTIFY THAT
+(Name)
+tn the practice of real estate business as a:
+at the following address(es):
+subfect to the following conditions
+SEAL
+REAL ESTATE BOARD
+Chairman
+Date
