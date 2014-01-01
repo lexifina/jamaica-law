@@ -1,0 +1,11 @@
+THE FOOD AND DRUGS ACT
+REGULATIONS
+(under section 21)
+The Food and Drugs Regulations, 1975
+L.N.
+65/75
+160/93
+90B/93
+20c/98
+55/2003
+37A/2010
