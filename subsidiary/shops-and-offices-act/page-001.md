@@ -1,0 +1,10 @@
+THE SHOPS AND OFFICES ACT
+REGULATIONS
+(under section 5)
+The Shops Regulations, 1961
+L.N.47A/90
+351/67
+416/67
+108/72
+461/73
+Act 15/2014
