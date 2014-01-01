@@ -1,0 +1,15 @@
+THE TRANSPORT AUTHORITY ACT
+ORDERS
+(Omitted)
+(under section 16)
+REGULATIONS
+under section 18
+The Transport Authority Regulations, 1988
+LN106 88
+31/92
+49/99
+133/2001
+6A/2005
+36/2010
+95A/2014
+SH-26
