@@ -1,0 +1,177 @@
+THE POST OFFICE (POSTAL CHARGES) ORDER.199
+SECOND SCHEDULE, Contd.
+2,260.00
+2,220.00
+2,220.00
+1,650.002,280.00
+10kg
+2,140.00
+2,140.00
+2,140.00
+2,140.00
+2,140.00
+2,140.00
+2,140.00
+1,410.001,880.002,740.00
+1,180.001,580.002,420.00
+860.001250.001,740.002,480.00
+1,400.001,980.00
+1,980.00
+1,400.001,980.00
+Surface Air Lifted (SAL) (Non-priority)
+Up to
+1,440.00
+1,520.00
+1,520.00
+1,560.00
+1,560.00
+1,560.00
+1,560.00
+1.560.00
+1560.00
+1560.00
+1,400.00
+Upto
+5kg
+S
+1,010.001,320.00
+1,240.00
+1.160.00
+1,160.00
+1,240.00
+1,240.00
+1,240.00
+1,240.00
+1.240.00
+1,240.00
+1,240.00
+820.001,060.00
+1,060.00
+820.001,060.00
+Upto
+PARCELS
+820.00
+970.00
+000
+900.00
+820.00
+000
+000
+970.00
+970.00
+0000
+1,020.00
+790.00
+820.00
+1kg
+Schedule of Overseas (International) Mail and Parcel Rates
+500g or part
+Amendments to Post Office Guide (1977)
+Airmalil (Priority)
+thereof
+260.00
+380.00
+380.00
+300.00
+360.00
+360.00
+30000
+0000
+360.00
+360.00
+360.00
+30000
+360.00
+260.00
+340.00
+280.00
+440.00
+440.00
+44000
+Effective March 1, 2010
+740.00
+1.090.00
+1,090.00
+860.00
+1,060.00
+1060.00
+1,060.00
+000900
+1,060.00
+1,060.00
+1,060.00
+880.00
+1,080.00
+780.00
+340.00
+00008
+1,290.00
+1,290.00
+1,290.00
+hit
+500g
+ For each 15
+grams or part
+LETTERS
+Airmail
+(Priority)
+thereof
+140.00
+180.00
+180.00
+140.00
+140.00
+140.00
+140.00
+140.00
+140.00
+140.00
+140.00
+00081
+180.00
+180.00
+180.00
+140.00
+140.00
+140.00
+140.00
+$
+Destination City
+Paris Ch. De Gaulle
+Bordeaux
+Nuku'Alofa
+Torshvn
+Helsinki
+Grenoble
+Marseille
+Toulouse
+Papeete
+Libreville
+Dresden
+Frankfurt
+aae
+Suva
+Lyon
+Banjul
+Tbilisi
+Berlin
+Nice
+Friendly Islands[Tonga]
+Country
+French Polynesia
+Faroe islands
+Georgia
+Germany
+Germany
+Gabon
+Gambia
+Germany
+Finland
+France
+France
+France
+France
+France
+France
+France
+Fiji
