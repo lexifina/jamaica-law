@@ -1,0 +1,157 @@
+20.05
+SECOND SCHEDULE, contd.
+2,420.00
+2,280.00
+2,780.00
+2,120.00
+640.001280.001690.002,460.00
+2,280.003,040.004,270.00
+2,320.00
+2,320.00
+2,320.00
+2,320.00
+2,320.00
+1,000.001,410.002,320.00
+600.001,000.001410.002,320.00
+000000000000
+2,160.00
+300000000000000009
+10kg
+2,320.00
+2,320.00
+Surface Air Lifted (SAL) (Non-priority)
+Upto
+2,040.00
+1,150.001500.00
+600.001,000.001,410.00
+1,000.001,410.00
+1,410.00
+1,410.00
+1,000.001,410.00
+1,740.00
+1,600.00
+1,000.001,410.00
+600.001,000.001,410.00
+5kg
+1,120.00
+1,200.001,600.00
+1,000.00
+1,000.00
+1380.00
+opd
+PARCELS
+1,010.00
+860.00
+860.00
+850.00
+00098
+600.00
+600.00
+00009
+00009
+600.00
+odn
+1kg
+600.00
+POST AND TELECOMMUNICATIONS DEPARTMENT
+Amendments to Post Office Guide (1977)
+Each additional
+500g or part
+Airmail (Priority)
+thereot
+300.00
+220.00
+360.00
+220.00
+240.00
+340.00
+360.00
+240.00
+240.00
+240.00
+240.00
+240.00
+240.00
+240.00
+240.00
+240.00
+240.00
+240.00
+Effective March 1, 2010
+660.00
+1,080.00
+700.00
+720.00
+970.00
+1080.00
+00006
+0000
+710.00
+710.00
+710.00
+710.00
+710.00
+710.00
+710.00
+S000
+710.00
+ist
+710.00
+710.00
+For each 15
+grams or part
+LErmRS
+Airmail
+(Priority)
+thereof
+180.00
+140.00
+180.00
+180.00
+140.00
+180.00
+180.00
+180.00
+180.00
+180.00
+180.00
+180.00
+180.00
+180.00
+180.00
+180.00
+180.00
+180.00
+Destination City
+Negeri Sembilan
+Luxembourg
+Antananarivo
+Kuala Lumpur
+Marina Island
+Pulau Pinang
+Lilongwe
+Kelantan
+Penang
+Vilnius
+Skopje
+Kedah
+Melaka
+Pahang
+zapeA
+Johor
+Perak
+Perlis
+Libya [Arab Jamahiriya]
+Madagascar [Malagasy]
+Country
+Liechtenstein
+Luxembourg
+Lithuania
+Macedonia
+Malaysia
+Malaysia
+Malaysia
+Malaysia
+Malaysia
+Malaysia
+Malaysia

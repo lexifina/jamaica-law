@@ -1,0 +1,153 @@
+20.03
+SECOND SCHEDULE, contd.
+1,760.00
+2,140.00
+1,000.001,380.00
+2,260.00
+2,540.00
+2,540.00
+2,540.00
+2,540.00
+2,540.00
+2,540.00
+2,540.00
+2,540.00
+2,540.00
+2,540.00
+3,120.00
+Upto
+10kg
+1,380.00
+Surface Air Lifted (SAL) (Non-priority)
+920.001,250.001,610.00
+1,220.001,540.001,860.00
+1,540.001,860.00
+00098t0000s't00000t
+1560.00
+1,220.001,540.001,860.00
+1,540:001860.00
+1,860.00
+1,860.00
+1,860.00
+1,860.00
+1,330.00
+1,000.00
+opd
+5kg
+1,240.00
+1,540.00
+1,220.001,540.00
+1,540.00
+1,060.00
+00008
+1,220.001,540.00
+00008
+PARCELS
+1,220.00
+1,220.00
+1,220.00
+1,220.00
+580.00
+500.00
+800.00
+970.00
+500.00
+580.00
+POST AND TELECOMMUNICATIONS DEPARTMENT
+1kg
+Amendments to Post Office Guide (1977)
+Each additional
+500g or part
+Airmail (Priority)
+thereof
+260.00
+360.00
+260.00
+420.00
+360.00
+360.00
+360.00
+360.00
+360.00
+360.00
+360.00
+30000
+0009
+360.00
+380.00
+20000
+260.00
+20000
+Effective March 1, 2010
+1,060.00
+800.00
+1,240.00
+1,080.00
+1,080.00
+1,080.00
+1,080.00
+1,080.00
+1,080.00
+1,080.00
+00080
+00080
+1,080.00
+920.00
+1,000.00
+760.00
+1,000.00
+800.00
+First
+8009
+For each 15
+grams or part
+LETTERS
+Airmail
+thereof
+140.00
+140.00
+140.00
+180.00
+140.00
+140.00
+140.00
+140.00
+140.00
+140.00
+140.00
+140.00
+140.00
+140.00
+180.00
+180.00
+180.00
+140.00
+Destination City
+Rome Fiumicino
+Tokyo Narita
+Tel Aviv
+Abidjan
+St.Helier
+Dooans
+Bologna
+Catania
+Dublin
+Jersey
+Linate
+Milan
+Naples
+runn
+Venice
+Verona
+Tokyo
+esd
+Jersey [Channel Islands]
+Ireland, Republic of
+Country
+Island of Jersey
+Ivory Coast [Cote
+Isle of Man
+uede
+geder
+sree
+italy
