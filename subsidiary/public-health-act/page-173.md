@@ -1,0 +1,22 @@
+THE PUBLIC HEALTH (TOBACCO CONTROL) REGULATIONS, 2013
+FIRST SCHEDULE, I
+PART III
+(Normative)
+Graphic Health Warnings for Use on Packages of Smoked Tobacco Products
+WARNING
+TAKE
+THE STEP
+QUIT
+WARNING
+QUIT SMOKING
+NOW
+MON
+Brand
+Brand
+WARNING
+WARNING
+Smoking Causes
+AGEING
+AGEING
+Brand
+Brand

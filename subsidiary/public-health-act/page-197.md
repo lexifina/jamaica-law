@@ -1,0 +1,14 @@
+THE PUBLIC HEALTH (TOBACCO CONTROL) REGULATIONS, 2013
+FIRST SCHEDULE, cOnt'd.
+PARTVII,cont'd.
+YOUR Smake May Kill YOUR Children
+WARNING
+WARNING
+YOUR Children
+YOUR Smoke
+May Kill
+BRAND
+sandxunc
+BRAND
+BRAND
+Set B graphic health warning-3

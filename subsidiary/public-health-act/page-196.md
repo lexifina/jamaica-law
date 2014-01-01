@@ -1,0 +1,28 @@
+FIRST SCHEDULE, cOnt'd.
+PART VII, cont'd.
+RSENC
+VINONIA
+TANIE
+Your smoke will Poison others
+ARSENIC
+AMMONIA
+CYANIDE
+HYDROGEN
+WARNING
+POISON
+NICOTINE
+MONDAER
+CARBOS
+WARNING
+NICOTINE
+NAPHTHALENE
+MONOXIDE
+CARBON
+Poison others
+Your smoke will
+WARNING
+BRAND
+Cher vesi Dtr
+BRAND
+BRAND
+Set B graphic health warning-2
