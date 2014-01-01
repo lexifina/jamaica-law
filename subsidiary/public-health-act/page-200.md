@@ -1,0 +1,16 @@
+FIRST SCHEDULE, COntd.
+PART VII, cont'd.
+NECK CANCER
+DEATH from
+CAUSE your
+SMOKING can
+WARNING
+Smoking
+CAUSE youm
+VARNI
+Causes NECK CANCER
+WARNING
+BRAND
+BRAND
+BRAND
+Set B graphic health warning-6
