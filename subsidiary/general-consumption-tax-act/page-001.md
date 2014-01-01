@@ -1,0 +1,17 @@
+THE GENERAL CONSUMPTION TAX ACT
+REGULATIONS
+(under section 63 (1))
+The General Consumption Tax Regulations, 1991
+L.N.
+16/98
+27/94
+15/97
+165/99
+32/2002
+Vide Act
+26/2003
+L.N.19D/2014
+Act 10 of 2014
+L.N.150/2014
+137A/2015
+207/2015
