@@ -1,0 +1,10 @@
+THE SHOPS AND OFFICES ACT
+Law
+27 of 1957.
+Acts
+[15th May, 1961.]
+41of 1966
+11 of 2004
+6th Sch.
+15 of 2014
+Sch.
