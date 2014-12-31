@@ -1,0 +1,11 @@
+187. Where a bankrupt was, at the date ofthe bankruptcy, liable--
+Proof in
+respect of
+distinct
+more distinct firms; or
+(b) as a sole contractor and also as a member of a firm,
+the fact that the firms are in whole or in part composed of the same
+individuals, or that the sole contractor is also one of the joint
+contractors, shall not prevent proof, in respect of the contracts
+against the properties respectively liable on the contracts.
+Proof of Claims.

@@ -1,0 +1,14 @@
+121.(1) All transactions by a bankrupt with any person dealing Good faith
+transactions
+acquired by the bankrupt after the bankruptcy, if completed before bankrupts
+any intervention by the trustee, are valid against the trustee, and any
+estate or interest in the property that by virtue of this Act, is vested
+in the trustee shall determine and pass in such manner and to such.
+extent as may be required for giving effect to the transaction.
+(2) For the purposes of this section, the receipt of any
+money, security or negotiable instrument from or by the order or.
+direction of a bankrupt by his banker and any payment and any
+delivery of any security or negotiable instrument made to or by the
+order or direction of a bankrupt by his banker, shall be deemed to
+be a transaction by the bankrupt with his banker dealing with the
+bankrupt for value.

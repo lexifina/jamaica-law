@@ -1,0 +1,34 @@
+120.(1)Where a person has acquired property of a bankrupt
+dealing with
+under a transaction that is void or under a voidable transaction that
+property
+obtained in
+is set aside and has sold, disposed of, realized or collected the
+void or
+property or any part thereof, the money or other proceeds, whether
+voidable
+further disposed of or not, shall be deemed to be the property of the
+transaction.
+trustee.
+(2) The trustee may recover the property or the value of
+the property or the money or proceeds from the property from the
+person who acquired it from the bankrupt or from any other person
+to whom he may have resold, transferred or paid over the proceeds
+of the property as fully and effectually as the trustee could have.
+recovered the property if it had not been so sold, disposed of,
+realized or collected.
+(3) Notwithstanding subsection (1), where any person to
+whom the property has been sold or disposed of has paid or given
+in good faith adequate valuable consideration for the property, that
+person shall be subject to the operation of this section however the
+trustee's recourse is solely against the person entering into the
+transaction with the bankrupt for recovery of the consideration so
+paid or given or the value of the property..
+(4) Where the consideration payable for or on any sale
+or resale of the property or any part of the property remains.
+
+The Insolvency Act, 2014
+[No.]
+85
+unsatisfied, the trustee is subrogated to the rights of the vendor to
+compel payment or satisfaction.

@@ -1,0 +1,25 @@
+113.---(1) Any settlement of property made
+property
+within one
+(a) within the period beginning on the day that is one year
+year void.
+before the date of the initial bankruptcy event in respect
+of the settlor; and
+(b) ending on the date that the settlor becomes bankrupt, both
+dates included, shall be void against the trustee.
+(2) Any settlement of property made within the period
+beginning on the day that is five years before the date of the initial
+bankruptcy event in respect of the settlor and ending on the date that
+the settlor became bankrupt, both dates included, is void against
+the trustee, if the trustee can prove that the settlor was at the time of
+making the settlement, unable to pay all the settlor's debts without.
+the aid of the property comprised in the settlement or that the interest
+of the settlor in the property did not pass on the execution thereof.
+(3) This section shall not apply to any settlement made ---
+(a)  before and in consideration of marriage;
+(b) in favour of a purchaser or incumbrancer in good faith
+and for valuable consideration; or
+(c) on or for the spouse or children of the settlor or property
+that has accrued to the settlor after the marriage in right
+of the settlor's spouse or children.
+Contracts in
