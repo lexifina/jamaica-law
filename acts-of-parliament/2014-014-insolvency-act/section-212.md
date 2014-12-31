@@ -1,0 +1,21 @@
+212.(1) Subject to the retention of such sums as may be
+declare
+dividends to
+necessary for the costs of administration or otherwise, the trustee
+ordinary
+shall, from time to time as required by the inspectors, declare and
+unsecured
+creditors.
+distribute dividends among the unsecured creditors entitled to
+dividends.
+(2) Where the validity of any claim filed with the trustee
+has not yet been determined, the trustee shall retain sufficient funds
+to provide for payment of the claim in the event that the claim is
+admitted.
+(3) No action for a dividend lies against the trustee, but, if
+the trustee refuses or fails to pay any dividend after having been
+directed to do so by the inspectors, the Court may, on the application
+of any creditor, order him to pay it, and also to pay personally,
+interest on the dividend for the time that it is withheld as well as the
+costs of the application.
+Thirty-day

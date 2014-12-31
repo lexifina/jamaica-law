@@ -1,0 +1,50 @@
+88.(1) Where the bankrupt is a lessee of premises, the trustee, Trustee may
+surrender
+the right to hold and retain the leased premises, until the expiration of with.
+leasehold
+held the premises had no bankruptcy occurred..
+(2) The tenancy of the leased premises shall terminate upon
+the trustee disclaiming the lease, but nothing shall prevent the trustee
+from transferring or disposing of a lease, leasehold property, or any
+interest of the lessee for the unexpired term to as full an extent as could
+have been done by the lessee had the bankruptcy not occurred.
+(3) Ifthe lease contains a covenant, condition or agreement
+that the lessee may not assign or sublet the premises without the leave.
+or consent of the landlord or other person, the covenant, condition or
+agreement shall be of no effect in case of such a transfer or disposition
+of the lease or leasehold propertyifthe Court, on the application of the.
+trustee and after notice of the application to the landlord, approves the.
+transfer or disposition proposed to be made of the lease or leasehold
+property
+(4) The entry of the trustee into possession of the leased.
+premises and the occupation of the premises by the trustee, while
+required for the purposes of the administration by the trustee, shall
+
+[No.]
+The Insolvency Act, 2014
+not be evidence of an intention on the part of the trustee to elect to
+retain the premises, nor affect the trustee's right to disclaim the
+lease.
+(5) If the trustee elects to retain the benefits of the lease.
+and after assigns the lease to a person approved by the Court, the.
+liability of the trustee and of the estate of the debtor is limited to the
+payment of rent for the period of time during which the trustee
+remains in possession of the leased premises.
+(6) The landlord may prove as a general creditor for all
+rent accrued and due at the date of bankruptcy plus any accelerated
+rent, not exceeding three months that may be claimed under the
+lease.
+(7) Except as referred to in subsection (6), the landlord
+shall not be entitled to prove as a creditor for rent for any portion
+of the unexpired term of the lease, but the trustee shall pay to the
+landlord for the period during which the trustee actually occupies
+and uses the premises from and after the date of bankruptcy a rental
+calculated on the basis of the lease and payable in accordance with
+its terms, but any payment already made to the landlord as rent in
+advance in respect of that period, and any payment to be made to
+the landlord in respect of accelerated rent, shall be credited against
+the amount payable by the trustee for that period.
+(8) Nothing in this section shall render the trustee
+personally liable beyond the assets of the debtor in possession of
+the trustee.
+Receiving

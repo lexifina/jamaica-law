@@ -1,0 +1,12 @@
+267.1 A trustee may apply to the Court for directions in
+Application
+for directions
+relation to any matter affecting the administration of the estate of a
+by trustee.
+bankrupt and the Court shall give in writing such directions,if any,
+as appears to be proper in the circumstances.
+2) Where an estate has not been fully administered within
+three years after the bankruptcy, the trustee shall report that fact to
+the Court as soon as practicable thereafter, and the Court shall
+make such order as it considers fit to expedite the administration of
+the estate.
