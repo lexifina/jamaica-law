@@ -1,0 +1,2 @@
+124. Warehoused goods entered or sold must be removed within 14
+days.

@@ -1,0 +1,2 @@
+134. Rummage certificate may be granted before completion of
+ discharge.
