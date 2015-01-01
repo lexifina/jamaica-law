@@ -1,0 +1,6 @@
+THE PROBATES (RE-SEALING) ACT
+Cap.309,
+Act
+11 of 2015
+[11th June, 1936.]
+Sch.
