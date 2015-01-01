@@ -1,0 +1,4 @@
+Act
+THE MINIMUM BUSINESS TAX ACT
+7 of 2015.
+[31st March, 2014.]
