@@ -1,0 +1,12 @@
+THE PARISH COUNCILS BUILDING ACT
+Cap.272.
+Acts
+30 of 1987
+[2nd' June, 1908.]
+S.6,
+28 of1991
+S. 15,
+40 of 1995
+S.3,
+1 of 2015
+$.58.
