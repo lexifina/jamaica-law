@@ -1,0 +1,8 @@
+34.(1) The Minister may make regulations prescribing
+anything required by this Act to be prescribed and for the
+better carrying out of the provisions of this Act.
+(2) The Minister may, by order, subject to affirmative
+resolution, vary the circumstances in which spent convictions
+may be disclosed.
+
+OF OFFENDERS)
