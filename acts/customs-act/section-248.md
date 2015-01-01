@@ -1,0 +1,2 @@
+248.
+Claims to seized goods to be in name of owner.

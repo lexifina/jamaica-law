@@ -1,0 +1,2 @@
+38. Contract prices of imported goods may be adjusted to meet change.
+in duty.

@@ -1,0 +1,1 @@
+143. Restriction on exportation of certain goods.
