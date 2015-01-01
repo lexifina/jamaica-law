@@ -1,0 +1,8 @@
+33. The Criminal Records Office shall be responsible for
+records.
+keeping, separate and apart from other criminal records, a
+record of all spent convictions and shall be responsible to
+ensure that there is a clear indication, on the criminal record
+of any person, that a conviction has become a spent conviction
+for the purposes of this Act..
+Regulations.
