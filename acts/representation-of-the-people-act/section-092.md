@@ -1,0 +1,19 @@
+92. Every person who directly or indirectly by himself Undue
+or by any other person on his behalf makes use of, or.
+influence
+threatens to make use of, any force, violence, or restraint,
+or inflicts, or threatens to inflict, by himself or by any
+other person, any temporal or spiritual injury, damage,
+
+REPRESENTATION OF THE PEOPLE
+harm or loss, upon or against any person, in order to
+induce or compel such person to vote or refrain from vot-.
+ing,or on account of such person having voted or refrained
+from voting, at any election, or who by abduction, duress
+or any fraudulent contrivance, impedes or prevents the
+free exercise of the franchise of any elector, or thereby
+compels, induces or prevails upon, any elector either to
+give or refrain from giving his vote at any election, shall
+be guilty of undue influence within the meaning of this
+Act.
+Persona-
