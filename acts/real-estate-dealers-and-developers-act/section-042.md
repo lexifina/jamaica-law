@@ -1,0 +1,9 @@
+42.-(1) Any notice required to be given by the Board
+Notices.
+to any person registered under this Act shall, unless the
+contrary is proved, be deemed to be served if sent by
+registered post to the address shown in the register in
+which his name is entered.
+(2) A copy of any notice served on a real estate sales-
+man shall be sent concurrently with the notice, by registered
+post, to the real estate dealer by whom he is employed
