@@ -1,0 +1,13 @@
+THE CASINO GAMING (APPROVED INTEGRATED RESORT DEVELOPMENT)
+(CELEBRATION JAMAICA DEVELOPMENT LIMITED ORDER, 2015
+SCHEDULE, cont'd.
+PART II
+Plan
+..
+sntpad
+Plan Showing Lands for Sale to
+Celebration Jamalca
+Secns 2021.22nd Pa16
+Secn29OdPcad2
+Secton Marne
+Legend
