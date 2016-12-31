@@ -1,0 +1,9 @@
+No.l 3  2016
+I assent,
+sovernor-General.
+JuneQoro
+AN ACT to Amend the Jury Act.
+day f June x014.]
+BE IT ENACTED by The Queen's Most Excellent Majesty, by and
+with the advice and consent ofthe Senate and House of Representatives
+of Jamaica, and by the authority of the same, as follows:--
