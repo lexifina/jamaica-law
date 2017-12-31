@@ -1,0 +1,20 @@
+94.-(1) Subject to subsection(2), apartner in alimited partnership Actions by
+partners
+may maintain a direct action against the limited partnership or another
+partner for legal or equitable relief, with or without an accounting as to
+the partnership's activities, to enforce the rights and otherwise protect
+the interests of the partner, including rights and interests under the limited
+partnership agreement or this Part or arising independently of the
+ partnership relationship.
+(2) A partner commencing a direct action under this section is
+required to plead and prove an actual or threatened injury that is not
+solely the result of an injury suffered or threatened to be suffered by the
+limited partnership
+(3) The accrual of and any time limitation on a right of action
+for a remedy under this section is governed by other law and the right
+to an accounting upon a dissolution and winding up does not revive a
+claim barred by law.
+
+[No. ]
+The Partnership (Limited) Act, 2017
+Derivative
