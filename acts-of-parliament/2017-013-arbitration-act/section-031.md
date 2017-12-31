@@ -1,0 +1,32 @@
+31.1) If
+of mediator.
+(a) an arbitration agreement provides for the appointment ofa
+mediator by a person who is not one of the parties; and
+
+The Arbitration Act, 2017
+[No. ]
+17
+(b) thatperson-
+ refuses to make the appointment; or
+(i
+ does not make the appointment within the time
+specified in the arbitration agreement or, if no time
+ is so specified, within a reasonable time after being
+requested by any party to make the appointment,
+the Court may, on the application of any party, appoint a mediator.
+(2) An appointment made by the Court under subsection (1)
+is not subject to appeal.
+(3) If an arbitration agreement provides for the appointment
+of a mediator and further provides that the person so appointed is to
+act as an arbitrator in the event that no settlement acceptable to the
+parties can be reached in the mediation proceedings-.
+(a) no objection may be made against the person's acting as an
+arbitrator, or against the person's conduct of the arbitral
+ proceedings, solely on the ground that the person had acted
+previously as a mediator in connection with some or all of
+the matters relating to the dispute submitted to arbitration;
+or
+(b) if the person declines to act as an arbitrator, any other person
+appointed as an arbitrator is not required first to act as a
+mediator unless it is otherwise expressed in the arbitration
+agreeement.

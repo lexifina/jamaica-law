@@ -1,0 +1,18 @@
+39.--(1) Subject to any contrary agreement by the parties, the
+written
+arbitral tribunal shall decide whether to hold oral hearings for the
+proceedings.
+presentation of evidence or for oral argument, or whether the
+proceedings shall be conducted on the basis of documents and other
+materials, however, unless the parties have agreed that no hearings shall
+be held, the arbitral tribunal shall hold the hearings at an appropriate
+stage of the proceedings, if so requested by a party.
+(2) The parties shall be given sufficient advance notice of any
+hearing and of any meeting of the arbitral tribunal for the purposes of
+inspection of goods, other property or documents.
+(3) All statements, documents or other information supplied.
+ to the arbitral tribunal by one party shall be communicated to the other
+party and any expert report or evidentiary document on which the
+ arbitral tribunal may rely in making its decision shall be communicated
+to the parties.
+Default of a
