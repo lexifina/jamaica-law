@@ -1,0 +1,3 @@
+17B. Tax not payable on temporary imports.
+PART IV
+PROVISIONS RELATING TO MAKING OF TAXABLE SUPPLY
