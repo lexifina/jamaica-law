@@ -1,0 +1,26 @@
+6. The principal Act is amended by inserting next after the
+new
+Sixteenth Schedule the following
+Seventeenth
+Schedule in
+Seventeenth Schedule
+(Section 133F(1)
+principal Act.
+FORM25,
+THECOMPANIESACT
+APPLICATIONFORTHEEXTENSIONOFTIMEFORTHEHOLDINGOF
+AN'ANNUAL GENERALMEETING(AGM)
+Pural to seion 133 ofthe Companics Act
+INAME OE COMPANY
+COMPANYNUMBER
+COMPANY TAX REGISTRATION NUMIBER
+A.nPRIVATE
+PUBLiC
+SNUMBER OFMEMBERS:
+GANAMEAND ADDRESS OFAPPLICANT
+ADDRESS:"
+STREET
+TOWN
+ROST
+OFFICE:
+PARISHE
