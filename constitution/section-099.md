@@ -1,0 +1,9 @@
+# 99. Acting Judges
+
+(1) If the office of Chief Justice is vacant or if the Chief Justice is for any reason unable to perform the functions of his office, then, until a person has been appointed to that office and assumed its functions or, as the case may be, until the Chief Justice has resumed those functions, they shall be performed by such other person, qualified under subsection (3) of section 98 of this Constitution for appointment as a Judge, as the Governor-General, acting in accordance with the advice of the Prime Minister may appoint for that purpose by instrument under the Broad Seal.
+
+(2) If the office of a Puisne Judge of the Supreme Court is vacant, or if any such Judge is appointed to act as Chief Justice or as a Judge of the Court of Appeal, or is for any reason unable to perform the functions of his office, the Governor-General, acting on the advice of the Judicial Service Commission, may by instrument under the Broad Seal appoint a person qualified under subsection (3) of section 98 of this Constitution for appointment as a Judge to act as a Judge of the Supreme Court, and any person so appointed shall, subject to the provisions of subsection (3) of section 100 of this Constitution, continue to act for the period of his appointment or, if no such period is specified, until his appointment is revoked by the Governor-General acting on the advice of the Judicial Service Commission:
+
+Provided that he may, at any time, resign his acting office.
+
+(3) Any person appointed to act as a Judge under the provisions of this section may, notwithstanding that the period of his appointment has expired or his appointment has been revoked, sit as a Judge for the purpose of delivering judgment or doing any other thing in relation to proceedings which were commenced before him while he was so acting.

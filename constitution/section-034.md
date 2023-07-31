@@ -1,0 +1,3 @@
+# 34. Establishment of Parliament
+
+There shall be a Parliament of Jamaica which shall consist of Her Majesty, a Senate and a House of Representatives.

@@ -1,0 +1,3 @@
+# 75. Presiding in Cabinet
+
+The Prime Minister shall, so far as is practicable, attend and preside at all meetings of the Cabinet and in his absence such other Minister shall preside as the Prime Minister shall appoint.
