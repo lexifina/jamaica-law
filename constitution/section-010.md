@@ -1,0 +1,7 @@
+# 10. Criminal liability of Commonwealth citizens
+
+A Commonwealth citizen who is not a citizen of Jamaica, or a citizen of the Republic of Ireland who is not a citizen of Jamaica, shall not be guilty of an offence against any law in force in Jamaica by reason of anything done or omitted in any part of the Commonwealth other than Jamaica or in the Republic of Ireland or in any foreign country unless—
+
+(a) the act or omission would be an offence if he were an alien; and
+
+(b) in the case of an act or omission in any part of the Commonwealth or in the Republic of Ireland, it would be an offence if the country in which the act was done or the omission made were a foreign country.

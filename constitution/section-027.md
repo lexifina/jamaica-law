@@ -1,0 +1,3 @@
+# 27. Establishment of office of Governor-General
+
+There shall be a Governor-General of Jamaica who shall be appointed by Her Majesty and shall hold office during Her Majesty’s pleasure and who shall be Her Majesty’s representative in Jamaica.
