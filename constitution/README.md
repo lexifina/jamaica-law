@@ -3,8 +3,9 @@
 The Constitution of Jamaica, the Second Schedule to the Jamaica (Constitution) Order in Council 1962
 (S.I. 1962 No. 1550), in force from the appointed day, 6 August 1962; English is its only language.
 
-Version: as amended to the Constitution (Amendment of Sections 96(1) and 121(1)) Act, 2023
-(Act 10 of 2023), in force 2023-07-31. Section 61 is not yet amended by Act 5 of 2024.
+Version: as amended to the Constitution (Amendment of Section 61) Act, 2024 (Act 5 of 2024),
+in force 2024-08-13. The Legal Information Portal of Jamaica publishes no later amendment as of
+2026-12-09; the Constitution (Amendment) (Republic) Bill, 2024 has not been enacted.
 
 140 section files (8 of them repealed, kept with the note the text prints; there is no section 25 in
 the printed text) and 3 schedule files: `section-NNN.md`, `section-003a.md`, `schedule-NN.md`.
@@ -31,6 +32,10 @@ Each starts with the section number and marginal note; labels are written as pri
   https://laws.moj.gov.jm/library/statute/the-jamaica-constitution-order-in-council-1962 (scanned reprint, pages authorised
   to L.N. 92C/2012; PDF sha256 `7a8bd9c8ce272ee1b66c9004e05a9e2e8d54d5dcac6a12ee52bf5d6ac8770863`), and the amending Acts of 2011, 2015, 2017 and
   2023 as the Legal Information Portal of Jamaica publishes them (acts-of-parliament/ in this repository).
+- Act 5 of 2024: https://lipj.gov.jm/record/91702 (PDF sha256 `e7075b77aa07a461f46842ceddcc3179d6d83dfcb20eb9bb8e01de5b42b43052`),
+  applied as its section 2 directs. Paragraph (d)(i) deletes "the Governor-General for assent" from
+  section 61(5) and puts nothing in its place, so the subsection reads "presented to under sections
+  56 and 57" as the Act leaves it.
 
 ## Where this text follows the official text, not the Constitute edition
 
