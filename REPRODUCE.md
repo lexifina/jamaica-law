@@ -84,3 +84,64 @@ The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
 - none
+
+## Law text from the Legal Information Portal of Jamaica (2026-11-26)
+
+laws.moj.gov.jm, the Ministry of Justice's Laws of Jamaica, answered 503 with a maintenance notice pointing to the Legal Information Portal of Jamaica (lipj.gov.jm), which now carries the laws. The portal is a Strapi CMS: `https://lipj.gov.jm/cms/api/categories?populate=*` lists every record of each category, and `/cms/api/records/<id>` with `populate[ocr]`, `populate[document]` and `populate[sourceFile]` gives the record, its dates and the portal's own machine-read text of each page. robots.txt disallows nothing and states no rate; `tools/lipj_fetch.py` used five requests in flight with backoff on 429/5xx: 2,716 records in 28 minutes, no 429 or 5xx seen.
+
+The PDFs are page scans (producers "Microsoft: Print To PDF", "Paper Capture", "Scan Plug-in"; most pages have no text layer). No OCR is run here: the text is the portal's served text, copied as it is, minus each page's running header, a bare page number and the "[The inclusion of this page is authorized by L.N. ...]" line. Records whose pages have no served text are held.
+
+Terms: the portal's Terms of Use page (`/cms/api/pages/4`) is an unfilled template ("Welcome to [Company Name]"), whose "no reproduction without express permission" clause names no one. Lexifina's decision: these are official texts of Jamaica, kept unaltered with the source in every commit, as for the other non-commercial official sources.
+
+Layout (`tools/lipj_build.py`):
+
+- `acts/<short-title>/`: Revised Laws of Jamaica (portal category 129), named from the short title the portal prints, without "The". Files: `title.md` (heading, arrangement of sections and margin notes before section 1), `section-NNN[a].md` (one per section, from the line "N." where the numbering restarts at 1 after the arrangement and runs on), `schedule-NN.md` (from "SCHEDULE" after the last section). Where no section numbering is found, one `text.md`.
+- `subsidiary/<short-title>/page-NNN.md`: subsidiary legislation (category 131). Each record bundles many instruments whose sections restart, so one file per page.
+- `acts-of-parliament/<year>-<number>-<short-title>/`: Acts as passed (categories 130 and 141), files as in `acts/`.
+- One commit per record, noon America/Jamaica (UTC-05:00) on its day; before 1970, from 1970-01-01 a second apart. Revised Laws and subsidiary: the record's `lastAmendment`, else its `editionYear`, else the day the portal published it; author `Revised Laws of Jamaica, as amended to <day>`. Acts as passed: the commencement day in square brackets at the head of the Act, else the day of assent, else 31 December of its year (a placeholder); author `Act <n> of <year>`. Trailers `Kind`, `In-force`, `In-force-basis`, `Text-source`, `Lipj-record`, `Source`, `Source-pdf`. Days after 2026-11-26 are held.
+- Judgments (Privy Council, Court of Appeal, Supreme Court) are in the private repository lexifina/jamaica-law-caselaw.
+
+Result: 2,474 records committed (613 Revised Laws, 262 subsidiary volumes, 1,599 Acts as passed; 793 kept as one file). Held, 42:
+
+- The Electoral Commission (Interim) Act (record 84476): no text: the portal serves only the page images (image-only PDF; not OCRed here)
+- The Kingston and St. Andrew Corporation (Amendment) Act 1981 (record 85886): no text: the portal serves only the page images (image-only PDF; not OCRed here)
+- The Dangerous Drugs (Amendment) Act (record 87273): no text: the portal serves only the page images (image-only PDF; not OCRed here)
+- The University Council of Jamaica Act (record 87280): no text: the portal serves only the page images (image-only PDF; not OCRed here)
+- The Real Estate (Dealers and Developers) Act (record 87288): no text: the portal serves only the page images (image-only PDF; not OCRed here)
+- The Exclusive Economic Zone Act (record 87373): no text: the portal serves only the page images (image-only PDF; not OCRed here)
+- The Securities (Amendment) Act (record 91407): no text: the portal serves only the page images (image-only PDF; not OCRed here)
+- The Wildlife Protection (Amendment) Act, 2025 (record 85668): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1974 (record 87568): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1962 (record 87569): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1966 (record 87571): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1979 (record 87573): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1980 (record 87574): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1982 (record 87575): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1983 (record 87576): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1985 (record 87577): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1987 (record 87578): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1989 (record 87579): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1991 (record 87580): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1994 (record 87581): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1973 (record 87585): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1972 (record 87586): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1975 (record 87587): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1963 (record 87588): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 2003 (record 87589): no date: no number/year in the title or file name and no commencement day in the text
+- Index 1968 (record 88447): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1968 (record 90220): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1964 (record 90395): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1967 (record 90396): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1984 (record 91481): no date: no number/year in the title or file name and no commencement day in the text
+- The Companies Act (record 92065): no date: no number/year in the title or file name and no commencement day in the text
+- The Registration of Titles, Cadastral Mapping and Tenure Clarification (Special Provisions) Act (record 92072): no date: no number/year in the title or file name and no commencement day in the text
+- The Fisheries Act (record 92479): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1991 (record 92582): no date: no number/year in the title or file name and no commencement day in the text
+- Alphabetical Index to Acts of 1996 (record 92583): no date: no number/year in the title or file name and no commencement day in the text
+- The Appropriation Act, 2026 (record 94170): day 2027-03-31 is after the build day (day of the Governor-General's assent printed at the head of the Act (no commencement day given in the text))
+- The Assets Tax (Specified Bodies) (Amendment) Act, 2026 (record 94171): day 2026-12-31 is after the build day (31 December of the Act's year (2026), a placeholder: the text states no day LIPJ's reader could find)
+- The Criminal Records (Rehabilitation of Offenders) (Amendment) Act, 2026 (record 94172): day 2026-12-31 is after the build day (31 December of the Act's year (2026), a placeholder: the text states no day LIPJ's reader could find)
+- The Cybercrimes (Amendment) Act, 2026 (record 94173): day 2026-12-31 is after the build day (31 December of the Act's year (2026), a placeholder: the text states no day LIPJ's reader could find)
+- The Financial Administration and Audit (Amendment) Act, 2026 (record 94175): day 2026-12-31 is after the build day (31 December of the Act's year (2026), a placeholder: the text states no day LIPJ's reader could find)
+- The Financial Investigations Division (Amendment) Act,2026 (record 94176): day 2026-12-31 is after the build day (31 December of the Act's year (2026), a placeholder: the text states no day LIPJ's reader could find)
+- The Income Tax (Amendment) Act, 2026 (record 94177): day 2026-12-31 is after the build day (31 December of the Act's year (2026), a placeholder: the text states no day LIPJ's reader could find)
