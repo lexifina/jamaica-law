@@ -5,13 +5,13 @@
 <img alt="Jamaican law in this repository: what it holds, changes by the year they took effect, completeness against the official sources, and the correctness of what is held" src="data/effort-light.svg" width="880">
 </picture>
 
-Jamaica's law as a git history, on the design every country here shares: one file per unit, one commit per version on the day it took effect, and the record that made each change as the commit's author. For now it holds no law text, only facts: a catalogue of Acts of Jamaica and Jamaica's actions on treaties. `git blame` names the day's record behind every line; `git log` lists every entry for an Act or a treaty; picking a date gives the record as it stood that day.
+Jamaica's law as a git history, on the design every country here shares: one file per unit, one commit per version on the day it took effect, and the record that made each change as the commit's author. It holds the Revised Laws of Jamaica, their subsidiary legislation and the Acts of Parliament as passed, from the Legal Information Portal of Jamaica, beside a catalogue of Acts and Jamaica's actions on treaties. `git blame` names the day's record behind every line; `git log` lists every entry for an Act or a treaty; picking a date gives the record as it stood that day.
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Jamaica's national law, which global-law reads at `jamaica/national/acts/`.
 
-**What is in it now:** no law text. [`catalogue/`](catalogue/README.md) lists 45 Acts from the Houses of Parliament's reports for 2010/2011 and 2011/2012, each with its number, title and day of assent (31 March 2010 to 6 December 2011), and 28 laws recorded by WIPO Lex, the Constitution among them, with their titles and dates (1888 to 2022); [`catalogue-by-year/`](catalogue-by-year/README.md) lists 150 Acts passed in 2016-2022, with number, title and a link to the PDF. [`un-treaties/`](un-treaties/README.md) records 80 actions on 51 multilateral treaties deposited with the UN Secretary-General (34 signatures, 28 ratifications, 15 accessions, 2 acceptances and 1 succession), from 21 March 1963 to 23 October 2020, and [`wipo-treaties/`](wipo-treaties/README.md) Jamaica's part in 50 treaties as WIPO Lex records it. [`data/laws.csv`](data/laws.csv) lists every dated entry; [`REPRODUCE.md`](REPRODUCE.md) says how the files were made.
+**What is in it now:** [`acts/`](acts/) holds the 613 Revised Laws of Jamaica as consolidated, one file per section (the Constitution and the Offences Against the Person, Larceny, Evidence, Criminal Justice (Administration) and Judicature Acts among them); [`subsidiary/`](subsidiary/) the 262 volumes of subsidiary legislation under them, one file per page; [`acts-of-parliament/`](acts-of-parliament/) 1,599 Acts as passed, 1845 to 2026, one file per section. 42 portal records are held back (see [`REPRODUCE.md`](REPRODUCE.md)). The catalogue and treaty records are unchanged: see [`catalogue/`](catalogue/README.md), [`un-treaties/`](un-treaties/README.md) and [`wipo-treaties/`](wipo-treaties/README.md).
 
-**Why there is no law text.** The Legal Information Portal of Jamaica ([lipj.gov.jm](https://lipj.gov.jm)) publishes the Revised Laws and the Acts of Parliament as page scans, and its terms of use call official legal documents public domain but limit the use of its legal repository to lawful, non-commercial purposes. The Houses of Parliament also publish Acts as scans. Until reuse is clear, only facts are taken; the laws will be added when it is.
+**The text is the portal's own machine reading of its page scans**, as its API serves it: no OCR is run here and nothing is checked against the printed page, so expect reading errors and margin notes mixed into the text. Each commit says so in a `Text-source:` trailer.
 
 Each Act is one file: `catalogue/act-29-2010.md` is Act No. 29/2010 and `catalogue-by-year/act-01-2016.md` Act No. 1/2016; `catalogue/law-08855.md` is WIPO Lex's entry for the Constitution of Jamaica. Each treaty is one file named from its number in the UN Treaty Collection: `un-treaties/untc-xxvii-7-d.md` is the Paris Agreement (XXVII-7-d).
 
@@ -65,7 +65,8 @@ Each day's entries are credited to a record named for that day (`Catalogue entri
 
 ## What it does not show
 
-- **Law text.** No Act, regulation or Constitution; the Portal lists 613 Revised Laws and 1,636 Acts of Parliament.
+- **A checked text.** The portal's machine reading is copied as served; margin notes and amendment references are interleaved with the sections.
+- **History of the Revised Laws.** Each Revised Law is one version, dated on the last amendment the portal records (or its edition year); earlier wording is only in the Acts as passed.
 - **Most Acts.** Only the Acts the Houses of Parliament list for 2010-2011 and 2016-2022 (Acts 12, 13 and 14 of 2011 are not in the reports) and the 28 laws and regulations from WIPO Lex. No case law.
 - **Days of assent for 2016-2022**, and the day any Act came into operation; many Acts commence later, by notice.
 - **Most treaty actions.** Only the 78 UN status pages read and WIPO Lex's list; no treaty text, reservations or declarations.
@@ -74,13 +75,14 @@ Each day's entries are credited to a record named for that day (`Catalogue entri
 
 | Source | Kind | Past versions | Notes |
 | --- | --- | --- | --- |
+| [Legal Information Portal of Jamaica](https://lipj.gov.jm) (Ministry of Justice and Constitutional Affairs) | Revised Laws, subsidiary legislation, Acts of Parliament (page scans with the portal's machine-read text) | Acts as passed, each on its day | Read on 26 November 2026 through the portal's API |
 | [Houses of Parliament of Jamaica](https://www.japarliament.gov.jm/) | Reports on Acts passed (2010/2011, 2011/2012) and yearly lists of Acts passed (2016-2022) | yes, each Act on its day of assent (2010-2011) or year (2016-2022) | Facts only: number, title, day or year, and a link to the PDF; read on 30 October 2026 |
 | [WIPO Lex](https://www.wipo.int/wipolex/en/members/profile/JM) | Catalogue of laws and treaties (CC BY 4.0) | yes, each entry on the date it records | 28 laws and 50 treaties: titles, dates and links; read on 30 October 2026 |
 | [United Nations Treaty Collection](https://treaties.un.org/) | Status pages of multilateral treaties deposited with the UN Secretary-General | yes, each action on its day | Facts only: treaty names and the dates of Jamaica's actions; read on 29 October 2026 |
 
 ## Licence
 
-See [`LICENSE`](LICENSE). Only facts are taken, which copyright does not protect: no text of any Act, and none of the reports' wording; WIPO Lex's content is CC BY 4.0 (source: World Intellectual Property Organization, which does not endorse this repository). Lexifina's arrangement, tables, commit messages and tools are CC BY 4.0.
+See [`LICENSE`](LICENSE). The laws are official texts of Jamaica, copied unaltered as the Legal Information Portal serves them; WIPO Lex's content is CC BY 4.0 (source: World Intellectual Property Organization, which does not endorse this repository). Lexifina's arrangement, tables, commit messages and tools are CC0 1.0.
 
 No AI model wrote, translated or corrected legal text; the scripts were written by an AI model, and no model runs when the history is built (see [`REPRODUCE.md`](REPRODUCE.md)).
 

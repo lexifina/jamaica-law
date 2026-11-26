@@ -1,0 +1,15 @@
+{
+  "corpus": "jm/national/acts",
+  "name": "Jamaica: Revised Laws, subsidiary legislation and Acts of Parliament from the Legal Information Portal",
+  "label": "Jamaica",
+  "language": "en",
+  "folders": [
+    "acts",
+    "subsidiary",
+    "acts-of-parliament",
+    "catalogue",
+    "catalogue-by-year",
+    "un-treaties",
+    "wipo-treaties"
+  ]
+}
